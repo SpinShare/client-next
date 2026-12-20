@@ -63,7 +63,7 @@ module.exports = {
                     genericName: 'SpinShare Client',
                     categories: ['Audio', 'Game'],
                     mimeType: ['x-scheme-handler/spinshare'],
-                    icon: './src/renderer/assets/images/icon.png',
+                    icon: Object.fromEntries(['512x512', '256x256', '128x128', '64x64', '48x48', '32x32'].map((size) => [size, `./build/icons/${size}.png`])),
                     runtime: 'org.freedesktop.Platform',
                     runtimeVersion: '26.08',
                     sdk: 'org.freedesktop.Sdk',
