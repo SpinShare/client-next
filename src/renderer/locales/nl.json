@@ -9,19 +9,19 @@
       "placeholder": "Een chart, charter of afspeellijst zoeken..."
     },
     "roomSync": {
-      "header": "",
-      "connected": "",
-      "outdated": "",
-      "disconnected": "",
-      "notInRoom": "",
-      "players": "",
-      "customsAllowed": "",
-      "customsNotAllowed": "",
-      "settingsHint": "",
+      "header": "Room-synchronisatie",
+      "connected": "Verbonden met {host}",
+      "outdated": "Verbonden, maar deze client is verouderd. Werk uw SpinShare-client bij",
+      "disconnected": "Niet verbonden. Controleer of \"Room Websocket\" is ingeschakeld in de spelinstellingen en of host/poort correct zijn",
+      "notInRoom": "Niet in een room",
+      "players": "{count} / {max} spelers",
+      "customsAllowed": "Customs toegestaan",
+      "customsNotAllowed": "Customs niet toegestaan",
+      "settingsHint": "U kunt het automatisch downloaden/bijwerken van charts instellen in de instellingen",
       "track": {
-        "missing": "",
-        "notCustom": "",
-        "notOnSpinShare": ""
+        "missing": "Ontbreekt",
+        "notCustom": "Geen custom chart",
+        "notOnSpinShare": "Niet op SpinShare"
       }
     },
     "auth": {
@@ -115,8 +115,8 @@
     },
     "play": "Speel",
     "addToQueue": "Toevoegen aan wachtrij",
-    "update": "",
-    "redownload": "",
+    "update": "Bijwerken",
+    "redownload": "Opnieuw downloaden",
     "tabs": {
       "detail": "Detail",
       "reviews": "Beoordelingen",
@@ -135,8 +135,8 @@
       "updated": "Bijgewerkt"
     },
     "dlc": {
-      "header": "",
-      "body": ""
+      "header": "DLC vereist",
+      "body": "In de toekomst is de DLC <strong>{title}</strong> vereist om deze chart te spelen."
     }
   },
   "playlist": {
@@ -180,7 +180,7 @@
     "hard": "Moeilijk",
     "expert": "Expert",
     "xd": "XD",
-    "remixd": ""
+    "remixd": "RemiXD"
   },
   "library": {
     "header": "Bibliotheek",
@@ -227,8 +227,8 @@
         "description": "Open automatisch de downloadwachtrij wanneer een nieuwe chart is toegevoegd aan de wachtrij"
       },
       "hideQueueDoneCheckmark": {
-        "label": "",
-        "description": ""
+        "label": "Vinkje van downloadwachtrij verbergen",
+        "description": "Verbergt het vinkje op de downloadwachtrij zodra alle downloads klaar zijn"
       },
       "sfxEnabled": {
         "label": "Geluidseffecten ingeschakeld",
@@ -237,33 +237,33 @@
       "musicEnabled": {
         "label": "Menu muziek ingeschakeld",
         "description": "Speelt menumuziek af",
-        "credit": ""
+        "credit": "Muziek door {artist}"
       },
       "musicTrack": {
-        "label": "",
-        "description": "",
-        "current": "",
-        "classic": "",
-        "custom": ""
+        "label": "Menumuziek",
+        "description": "Het nummer dat als menumuziek wordt afgespeeld",
+        "current": "3.0",
+        "classic": "Klassiek (vóór 3.0)",
+        "custom": "Aangepast"
       },
       "musicCustomPath": {
-        "label": "",
-        "description": "",
-        "placeholder": "",
-        "select": "",
-        "noFile": ""
+        "label": "Aangepaste menumuziek",
+        "description": "Audiobestand dat als menumuziek wordt afgespeeld (ogg, mp3, wav, flac, m4a, opus)",
+        "placeholder": "Geen bestand geselecteerd",
+        "select": "Selecteer",
+        "noFile": "Kies een audiobestand om aangepaste menumuziek af te spelen"
       },
       "musicVolume": {
-        "label": "",
-        "description": ""
+        "label": "Volume menumuziek",
+        "description": "Het volume van de menumuziek"
       },
       "sfxVolume": {
-        "label": "",
-        "description": ""
+        "label": "Volume geluidseffecten",
+        "description": "Het volume van de UI geluidseffecten"
       },
       "previewVolume": {
-        "label": "",
-        "description": ""
+        "label": "Volume voorbeeld",
+        "description": "Het volume van chart voorbeelden"
       }
     },
     "account": {
@@ -280,62 +280,62 @@
         "label": "Customs pad",
         "description": "Pad naar de map met custom charts",
         "placeholder": "Nog niet ingesteld",
-        "notAFolder": "",
+        "notAFolder": "Dit pad is geen geldige map.",
         "select": "Selecteer",
         "detect": "Detecteer"
       },
       "libraryHashCache": {
-        "label": "",
-        "description": "",
-        "hours4": "",
-        "hours12": "",
-        "day1": "",
-        "days3": "",
-        "days7": ""
+        "label": "Interval voor updatecontrole",
+        "description": "Hoe lang de bibliotheek onthoudt welke charts updates hebben op SpinShare",
+        "hours4": "4 uur",
+        "hours12": "12 uur",
+        "day1": "1 dag",
+        "days3": "3 dagen",
+        "days7": "7 dagen"
       }
     },
     "roomSync": {
-      "header": "",
+      "header": "Room-synchronisatie",
       "enabled": {
-        "label": "",
-        "description": ""
+        "label": "Room-synchronisatie inschakelen",
+        "description": "Schakelt ondersteuning voor online rooms van Spin Rhythm XD in en downloadt of werkt de charts die nodig zijn voor de room automatisch bij"
       },
       "host": {
-        "label": "",
-        "description": "",
-        "placeholder": "",
-        "invalid": ""
+        "label": "Room Websocket-host",
+        "description": "Host en poort van de room websocket-server",
+        "placeholder": "localhost:6767",
+        "invalid": "Gebruik het formaat host:poort."
       },
       "autoDownload": {
-        "label": "",
-        "description": ""
+        "label": "Charts automatisch downloaden",
+        "description": "Downloadt charts van de room die ontbreken in uw bibliotheek"
       },
       "autoUpdate": {
-        "label": "",
-        "description": ""
+        "label": "Charts automatisch bijwerken",
+        "description": "Werkt charts van de room bij die verouderd zijn in uw bibliotheek"
       }
     },
     "experimental": {
-      "header": "",
+      "header": "Experimenteel",
       "openDebugger": {
-        "label": "",
-        "description": "",
-        "open": ""
+        "label": "Debugger openen",
+        "description": "Opent de ontwikkelaarstools",
+        "open": "Debugger openen"
       }
     },
     "gamepad": {
       "mode": {
-        "label": "",
-        "description": "",
-        "auto": "",
-        "on": "",
-        "off": ""
+        "label": "Gamepadmodus (Big Picture)",
+        "description": "Een console-achtige interface die u volledig met een gamepad kunt bedienen. \"Automatisch\" schakelt deze in op SteamOS en de Steam Deck.",
+        "auto": "Automatisch",
+        "on": "Aan",
+        "off": "Uit"
       },
       "diagnostics": {
-        "label": "",
-        "description": "",
-        "show": "",
-        "hide": ""
+        "label": "Controllerdiagnose",
+        "description": "Toont welke controllers SpinShare detecteert. Handig als uw controller niet werkt.",
+        "show": "Tonen",
+        "hide": "Verbergen"
       }
     }
   },
@@ -368,64 +368,64 @@
   },
   "dialogs": {
     "chartNotFound": {
-      "title": "",
-      "message": ""
+      "title": "Fout bij het laden van de chart",
+      "message": "Er is geen chart met het ID: {id}"
     },
     "userNotFound": {
-      "title": "",
-      "message": ""
+      "title": "Fout bij het laden van de gebruiker",
+      "message": "Er is geen gebruiker met het ID: {id}"
     },
     "playlistNotFound": {
-      "title": "",
-      "message": ""
+      "title": "Fout bij het laden van de playlist",
+      "message": "Er is geen playlist met het ID: {id}"
     },
     "selectFolder": {
-      "title": "",
-      "message": "",
-      "button": ""
+      "title": "Map selecteren",
+      "message": "Selecteer de map die je wilt openen",
+      "button": "Openen"
     },
     "selectMusicFile": {
-      "title": "",
-      "button": "",
-      "filter": ""
+      "title": "Menumuziek kiezen",
+      "button": "Kiezen",
+      "filter": "Audiobestanden"
     }
   },
   "notifications": {
-    "downloadComplete": "",
-    "downloadFailed": "",
+    "downloadComplete": "Download voltooid",
+    "downloadFailed": "Download mislukt",
     "queueFinished": {
-      "title": "",
-      "body": ""
+      "title": "Wachtrij voltooid",
+      "body": "Alle charts zijn gedownload of mislukt."
     }
   },
   "bigPicture": {
     "hints": {
-      "select": "",
-      "back": "",
-      "search": "",
-      "download": "",
-      "downloads": "",
-      "keyboard": "",
-      "confirm": "",
-      "page": "",
-      "menu": "",
-      "close": "",
-      "steamKeyboard": ""
+      "select": "Selecteren",
+      "back": "Terug",
+      "search": "Zoeken",
+      "download": "Downloaden",
+      "downloads": "Downloads",
+      "keyboard": "Toetsenbord",
+      "confirm": "Bevestigen",
+      "page": "Pagina",
+      "menu": "Menu",
+      "close": "Sluiten",
+      "steamKeyboard": "Toetsenbord verschijnt niet? Druk op STEAM + X"
     },
     "home": {
-      "seeAll": ""
+      "seeAll": "Alles bekijken"
     },
     "search": {
-      "header": "",
-      "submit": "",
-      "cancel": ""
+      "header": "Zoeken",
+      "submit": "Zoeken",
+      "cancel": "Annuleren"
     },
     "chart": {
-      "queued": "",
-      "explicit": ""
+      "queued": "In wachtrij",
+      "explicit": "Expliciete inhoud"
     },
     "account": {
-      "clearAll": ""
+      "clearAll": "Alles wissen"
     }
   }
 }
