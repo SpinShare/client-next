@@ -2,7 +2,7 @@
     <router-view v-slot="{ Component }">
         <component
             :is="Component"
-            :key="route.fullPath"
+            :key="viewKey"
         />
     </router-view>
 
@@ -26,7 +26,7 @@ import bgmDefaultFile from '@/assets/audio/bgm_default.ogg?url';
 import bgmClassicFile from '@/assets/audio/bgm_classic.ogg?url';
 import queueDoneFile from '@/assets/audio/queue_done.ogg?url';
 import errorFile from '@/assets/audio/error.ogg?url';
-import { inject, onMounted, onUnmounted, ref } from 'vue';
+import { computed, inject, onMounted, onUnmounted, ref } from 'vue';
 import UpdateToast from '@/components/UpdateToast.vue';
 import { useRoute, useRouter } from 'vue-router';
 import LibraryRebuildOverlay from '@/components/LibraryRebuildOverlay.vue';
@@ -48,6 +48,13 @@ const sfxQueueDone = ref(null);
 const sfxError = ref(null);
 const updateAvailable = ref(false);
 const isPreviewPlaying = ref(false);
+
+// Nested routes are keyed by their parent path, so layouts (e.g. the chart header) persist across tab changes
+const viewKey = computed(() => {
+    const [parent, ...children] = route.matched;
+    if (!parent || children.length === 0) return route.fullPath;
+    return parent.path.replace(/:(\w+)/g, (_, name) => route.params[name] ?? '');
+});
 
 const BGM_TRACKS = {
     '3.0': bgmDefaultFile,

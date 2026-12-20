@@ -297,7 +297,7 @@ async function handleNotificationClick(notification) {
 <style scoped>
 .account-pill {
     @apply flex items-center gap-2 h-[48px] pl-2 pr-4 rounded cursor-pointer transition-colors;
-    @apply bg-base-200/80 text-base-800 dark:bg-base-900/80 dark:text-base-100 border border-base-300 dark:border-base-800;
+    @apply bg-base-200/80 text-base-800 dark:bg-base-900/80 dark:text-base-100;
 
     &:hover,
     &.open {

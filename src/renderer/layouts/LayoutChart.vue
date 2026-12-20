@@ -382,8 +382,9 @@ function handlePreviewError(event) {
 }
 
 watch(
-    () => [route.params.chartId],
-    async () => {
+    () => route.params.chartId,
+    async (newChartId) => {
+        if (!newChartId || newChartId === chartId.value) return;
         stopPreview();
         chartId.value = route.params.chartId;
         chart.value = await api.getChartDetail(chartId.value);

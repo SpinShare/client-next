@@ -154,8 +154,9 @@ function handleCopyLink() {
 }
 
 watch(
-    () => [route.params.userId],
-    async () => {
+    () => route.params.userId,
+    async (newUserId) => {
+        if (!newUserId || newUserId === userId.value) return;
         userId.value = route.params.userId;
         user.value = await api.getUserDetail(userId.value);
         if (user.value === null) {
