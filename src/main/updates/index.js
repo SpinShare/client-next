@@ -1,6 +1,18 @@
 import { app } from 'electron';
 import { EventEmitter } from 'events';
 
+export function parseVersion(value) {
+    const match = typeof value === 'string' ? value.match(/(\d+)\.(\d+)\.(\d+)/) : null;
+    return match ? match.slice(1, 4).map(Number) : null;
+}
+
+export function compareVersions(a, b) {
+    for (let i = 0; i < 3; i++) {
+        if (a[i] !== b[i]) return a[i] - b[i];
+    }
+    return 0;
+}
+
 export class UpdateManager extends EventEmitter {
     constructor(settingsManager) {
         super();
@@ -32,8 +44,10 @@ export class UpdateManager extends EventEmitter {
             return false;
         }
 
-        const latestRelease = data.find((r) => r.prerelease === false) || null;
-        const hasNewRelease = !latestRelease?.name?.includes(app.getVersion()) || false;
+        const latestRelease = data.find((r) => r.prerelease === false && !r.draft) || null;
+        const latestVersion = parseVersion(latestRelease?.tag_name) ?? parseVersion(latestRelease?.name);
+        const currentVersion = parseVersion(app.getVersion());
+        const hasNewRelease = !!latestVersion && !!currentVersion && compareVersions(latestVersion, currentVersion) > 0;
 
         this.settingsManager.updateOrInsert('updateAvailable', hasNewRelease);
         this.emit('update-check-done', hasNewRelease);
