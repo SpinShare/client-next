@@ -126,6 +126,7 @@ watch(
 );
 mittInstance.on('save-settings', (newSettings) => {
     gamepadState.setting = newSettings.gamepadUi || 'auto';
+    gamepadState.experimental = !!newSettings.showExperimentalSettings;
 });
 app.provide('navigation', navigation);
 

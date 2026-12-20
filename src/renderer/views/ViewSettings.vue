@@ -197,38 +197,6 @@
                 </SettingsItem>
             </SettingsSection>
 
-            <SettingsSection :label="$t('settings.gamepad.header')">
-                <SettingsItem
-                    :label="$t('settings.gamepad.mode.label')"
-                    :description="$t('settings.gamepad.mode.description')"
-                >
-                    <select
-                        class="select"
-                        v-model="settings.gamepadUi"
-                        @change="handleSave"
-                        v-interactable
-                    >
-                        <option value="auto">{{ $t('settings.gamepad.mode.auto') }}</option>
-                        <option value="on">{{ $t('settings.gamepad.mode.on') }}</option>
-                        <option value="off">{{ $t('settings.gamepad.mode.off') }}</option>
-                    </select>
-                </SettingsItem>
-                <SettingsItem
-                    :label="$t('settings.gamepad.diagnostics.label')"
-                    :description="$t('settings.gamepad.diagnostics.description')"
-                >
-                    <button
-                        class="button"
-                        @click="showGamepadDiagnostics = !showGamepadDiagnostics"
-                        v-interactable
-                    >
-                        <Remixicon icon="gamepad" />
-                        <span>{{ showGamepadDiagnostics ? $t('settings.gamepad.diagnostics.hide') : $t('settings.gamepad.diagnostics.show') }}</span>
-                    </button>
-                </SettingsItem>
-                <GamepadDiagnostics v-if="showGamepadDiagnostics" />
-            </SettingsSection>
-
             <SettingsSection
                 :label="$t('settings.account.header')"
                 v-if="isLoggedIn"
@@ -298,13 +266,10 @@
                 </SettingsItem>
             </SettingsSection>
 
-            <SettingsSection
-                :label="$t('settings.experimental.header')"
-                v-if="settings.showExperimentalSettings"
-            >
+            <SettingsSection :label="$t('settings.roomSync.header')">
                 <SettingsItem
-                    :label="$t('settings.experimental.roomSyncEnabled.label')"
-                    :description="$t('settings.experimental.roomSyncEnabled.description')"
+                    :label="$t('settings.roomSync.enabled.label')"
+                    :description="$t('settings.roomSync.enabled.description')"
                 >
                     <Switch
                         v-model="settings.roomSyncEnabled"
@@ -312,23 +277,23 @@
                     />
                 </SettingsItem>
                 <SettingsItem
-                    :label="$t('settings.experimental.roomSyncHost.label')"
-                    :description="$t('settings.experimental.roomSyncHost.description')"
-                    :error="roomSyncHostIsValid ? null : $t('settings.experimental.roomSyncHost.invalid')"
+                    :label="$t('settings.roomSync.host.label')"
+                    :description="$t('settings.roomSync.host.description')"
+                    :error="roomSyncHostIsValid ? null : $t('settings.roomSync.host.invalid')"
                 >
                     <input
                         v-interactable
                         class="input"
                         type="text"
-                        :placeholder="$t('settings.experimental.roomSyncHost.placeholder')"
+                        :placeholder="$t('settings.roomSync.host.placeholder')"
                         :disabled="!settings.roomSyncEnabled"
                         v-model.trim="settings.roomSyncHost"
                         @change="handleSave"
                     />
                 </SettingsItem>
                 <SettingsItem
-                    :label="$t('settings.experimental.roomSyncAutoDownload.label')"
-                    :description="$t('settings.experimental.roomSyncAutoDownload.description')"
+                    :label="$t('settings.roomSync.autoDownload.label')"
+                    :description="$t('settings.roomSync.autoDownload.description')"
                 >
                     <Switch
                         v-model="settings.roomSyncAutoDownload"
@@ -337,8 +302,8 @@
                     />
                 </SettingsItem>
                 <SettingsItem
-                    :label="$t('settings.experimental.roomSyncAutoUpdate.label')"
-                    :description="$t('settings.experimental.roomSyncAutoUpdate.description')"
+                    :label="$t('settings.roomSync.autoUpdate.label')"
+                    :description="$t('settings.roomSync.autoUpdate.description')"
                 >
                     <Switch
                         v-model="settings.roomSyncAutoUpdate"
@@ -346,6 +311,41 @@
                         @change="handleSave"
                     />
                 </SettingsItem>
+            </SettingsSection>
+
+            <SettingsSection
+                :label="$t('settings.experimental.header')"
+                v-if="settings.showExperimentalSettings"
+            >
+                <SettingsItem
+                    :label="$t('settings.gamepad.mode.label')"
+                    :description="$t('settings.gamepad.mode.description')"
+                >
+                    <select
+                        class="select"
+                        v-model="settings.gamepadUi"
+                        @change="handleSave"
+                        v-interactable
+                    >
+                        <option value="auto">{{ $t('settings.gamepad.mode.auto') }}</option>
+                        <option value="on">{{ $t('settings.gamepad.mode.on') }}</option>
+                        <option value="off">{{ $t('settings.gamepad.mode.off') }}</option>
+                    </select>
+                </SettingsItem>
+                <SettingsItem
+                    :label="$t('settings.gamepad.diagnostics.label')"
+                    :description="$t('settings.gamepad.diagnostics.description')"
+                >
+                    <button
+                        class="button"
+                        @click="showGamepadDiagnostics = !showGamepadDiagnostics"
+                        v-interactable
+                    >
+                        <Remixicon icon="gamepad" />
+                        <span>{{ showGamepadDiagnostics ? $t('settings.gamepad.diagnostics.hide') : $t('settings.gamepad.diagnostics.show') }}</span>
+                    </button>
+                </SettingsItem>
+                <GamepadDiagnostics v-if="showGamepadDiagnostics" />
                 <SettingsItem
                     :label="$t('settings.experimental.openDebugger.label')"
                     :description="$t('settings.experimental.openDebugger.description')"

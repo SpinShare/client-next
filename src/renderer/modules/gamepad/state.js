@@ -5,6 +5,7 @@ import { computed, reactive, watch } from 'vue';
  */
 export const gamepadState = reactive({
     setting: 'auto',
+    experimental: false,
     platform: {
         platform: '',
         forceBigPicture: false,
@@ -30,6 +31,7 @@ export const gamepadState = reactive({
 
 export const isBigPicture = computed(() => {
     if (gamepadState.platform.forceBigPicture) return true;
+    if (!gamepadState.experimental) return false;
     if (gamepadState.setting === 'on') return true;
     if (gamepadState.setting === 'off') return false;
     return gamepadState.platform.isSteamOS || gamepadState.platform.isGamescope || gamepadState.platform.isSteamDeck;
@@ -67,6 +69,7 @@ export async function initGamepadState(settingsManager) {
         console.error('[Gamepad] Could not get platform info', error);
     }
     gamepadState.setting = (await settingsManager.get('gamepadUi')) || 'auto';
+    gamepadState.experimental = !!(await settingsManager.get('showExperimentalSettings'));
 
     watch(
         isBigPicture,

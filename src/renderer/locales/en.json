@@ -294,26 +294,29 @@
         "days7": "7 days"
       }
     },
-    "experimental": {
-      "header": "Experimental",
-      "roomSyncEnabled": {
+    "roomSync": {
+      "header": "Room Synchronization",
+      "enabled": {
         "label": "Enable Room Synchronization",
         "description": "Enables Spin Rhythm XD Online Room support and automatically downloads or updates the charts needed for the room"
       },
-      "roomSyncHost": {
+      "host": {
         "label": "Room Websocket host",
         "description": "Host and port of the room websocket server",
         "placeholder": "localhost:6767",
         "invalid": "Use the format host:port."
       },
-      "roomSyncAutoDownload": {
+      "autoDownload": {
         "label": "Automatically download charts",
         "description": "Downloads charts of the room that are missing from your library"
       },
-      "roomSyncAutoUpdate": {
+      "autoUpdate": {
         "label": "Automatically update charts",
         "description": "Updates charts of the room that are outdated in your library"
-      },
+      }
+    },
+    "experimental": {
+      "header": "Experimental",
       "openDebugger": {
         "label": "Open Debugger",
         "description": "Opens the developer tools",
@@ -321,7 +324,6 @@
       }
     },
     "gamepad": {
-      "header": "Controller",
       "mode": {
         "label": "Gamepad mode (Big Picture)",
         "description": "A console-like interface you can fully control with a gamepad. \"Automatic\" turns it on for SteamOS and the Steam Deck.",
