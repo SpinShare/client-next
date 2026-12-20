@@ -9,19 +9,19 @@
       "placeholder": "Busca una canción, usuario o lista de reproducción..."
     },
     "roomSync": {
-      "header": "",
-      "connected": "",
-      "outdated": "",
-      "disconnected": "",
-      "notInRoom": "",
-      "players": "",
-      "customsAllowed": "",
-      "customsNotAllowed": "",
-      "settingsHint": "",
+      "header": "Sincronización de sala",
+      "connected": "Conectado a {host}",
+      "outdated": "Conectado, pero este cliente está desactualizado. Por favor, actualiza tu cliente de SpinShare",
+      "disconnected": "No conectado. Comprueba que \"Room Websocket\" esté activado en los ajustes del juego y que el host/puerto sean correctos",
+      "notInRoom": "No estás en una sala",
+      "players": "{count} / {max} jugadores",
+      "customsAllowed": "Canciones personalizadas permitidas",
+      "customsNotAllowed": "Canciones personalizadas no permitidas",
+      "settingsHint": "Puedes configurar la descarga/actualización automática de canciones en los ajustes",
       "track": {
-        "missing": "",
-        "notCustom": "",
-        "notOnSpinShare": ""
+        "missing": "Falta",
+        "notCustom": "No es una canción personalizada",
+        "notOnSpinShare": "No está en SpinShare"
       }
     },
     "auth": {
@@ -115,8 +115,8 @@
     },
     "play": "Jugar",
     "addToQueue": "Añadir a la cola",
-    "update": "",
-    "redownload": "",
+    "update": "Actualizar",
+    "redownload": "Volver a descargar",
     "tabs": {
       "detail": "Detalle",
       "reviews": "Reseñas",
@@ -135,8 +135,8 @@
       "updated": "Actualizado"
     },
     "dlc": {
-      "header": "",
-      "body": ""
+      "header": "DLC requerido",
+      "body": "En el futuro, el DLC <strong>{title}</strong> será necesario para jugar esta canción."
     }
   },
   "playlist": {
@@ -180,7 +180,7 @@
     "hard": "Difícil",
     "expert": "Experto",
     "xd": "XD",
-    "remixd": ""
+    "remixd": "RemiXD"
   },
   "library": {
     "header": "Biblioteca",
@@ -227,8 +227,8 @@
         "description": "Abrir automáticamente la cola de descargas cada vez que se ha añadido una nueva canción a la cola"
       },
       "hideQueueDoneCheckmark": {
-        "label": "",
-        "description": ""
+        "label": "Ocultar la marca de la cola de descargas",
+        "description": "Oculta la marca de la cola de descargas cuando todas las descargas han terminado"
       },
       "sfxEnabled": {
         "label": "Efectos de sonido activados",
@@ -237,33 +237,33 @@
       "musicEnabled": {
         "label": "Música de menú activada",
         "description": "Reproducir música de menú",
-        "credit": ""
+        "credit": "Música de {artist}"
       },
       "musicTrack": {
-        "label": "",
-        "description": "",
-        "current": "",
-        "classic": "",
-        "custom": ""
+        "label": "Música del menú",
+        "description": "La pista que se reproduce como música del menú",
+        "current": "3.0",
+        "classic": "Clásica (antes de 3.0)",
+        "custom": "Personalizada"
       },
       "musicCustomPath": {
-        "label": "",
-        "description": "",
-        "placeholder": "",
-        "select": "",
-        "noFile": ""
+        "label": "Música del menú personalizada",
+        "description": "Archivo de audio que se reproduce como música del menú (ogg, mp3, wav, flac, m4a, opus)",
+        "placeholder": "Ningún archivo seleccionado",
+        "select": "Seleccionar",
+        "noFile": "Selecciona un archivo de audio para reproducir música del menú personalizada"
       },
       "musicVolume": {
-        "label": "",
-        "description": ""
+        "label": "Volumen de la música de menú",
+        "description": "El volumen de la música de menú"
       },
       "sfxVolume": {
-        "label": "",
-        "description": ""
+        "label": "Volumen de los efectos de sonido",
+        "description": "El volumen de los efectos de sonido UI"
       },
       "previewVolume": {
-        "label": "",
-        "description": ""
+        "label": "Volumen de la vista previa",
+        "description": "El volumen de las vistas previas de canciones"
       }
     },
     "account": {
@@ -280,62 +280,62 @@
         "label": "Directorio de archivos",
         "description": "Ruta a su carpeta de canciones para el juego",
         "placeholder": "Aún no definido",
-        "notAFolder": "",
+        "notAFolder": "Esta ruta no es una carpeta válida.",
         "select": "Seleccionar",
         "detect": "Detectar"
       },
       "libraryHashCache": {
-        "label": "",
-        "description": "",
-        "hours4": "",
-        "hours12": "",
-        "day1": "",
-        "days3": "",
-        "days7": ""
+        "label": "Intervalo de búsqueda de actualizaciones",
+        "description": "Cuánto tiempo recuerda la biblioteca qué canciones tienen actualizaciones en SpinShare",
+        "hours4": "4 horas",
+        "hours12": "12 horas",
+        "day1": "1 día",
+        "days3": "3 días",
+        "days7": "7 días"
       }
     },
     "roomSync": {
-      "header": "",
+      "header": "Sincronización de sala",
       "enabled": {
-        "label": "",
-        "description": ""
+        "label": "Activar sincronización de sala",
+        "description": "Activa la compatibilidad con las salas online de Spin Rhythm XD y descarga o actualiza automáticamente las canciones necesarias para la sala"
       },
       "host": {
-        "label": "",
-        "description": "",
-        "placeholder": "",
-        "invalid": ""
+        "label": "Host del websocket de la sala",
+        "description": "Host y puerto del servidor websocket de la sala",
+        "placeholder": "localhost:6767",
+        "invalid": "Usa el formato host:puerto."
       },
       "autoDownload": {
-        "label": "",
-        "description": ""
+        "label": "Descargar canciones automáticamente",
+        "description": "Descarga las canciones de la sala que faltan en tu biblioteca"
       },
       "autoUpdate": {
-        "label": "",
-        "description": ""
+        "label": "Actualizar canciones automáticamente",
+        "description": "Actualiza las canciones de la sala que están desactualizadas en tu biblioteca"
       }
     },
     "experimental": {
-      "header": "",
+      "header": "Experimental",
       "openDebugger": {
-        "label": "",
-        "description": "",
-        "open": ""
+        "label": "Abrir depurador",
+        "description": "Abre las herramientas de desarrollo",
+        "open": "Abrir depurador"
       }
     },
     "gamepad": {
       "mode": {
-        "label": "",
-        "description": "",
-        "auto": "",
-        "on": "",
-        "off": ""
+        "label": "Modo mando (Big Picture)",
+        "description": "Una interfaz tipo consola que puedes controlar completamente con un mando. \"Automático\" la activa en SteamOS y en Steam Deck.",
+        "auto": "Automático",
+        "on": "Activado",
+        "off": "Desactivado"
       },
       "diagnostics": {
-        "label": "",
-        "description": "",
-        "show": "",
-        "hide": ""
+        "label": "Diagnóstico de mandos",
+        "description": "Muestra qué mandos detecta SpinShare. Útil si tu mando no funciona.",
+        "show": "Mostrar",
+        "hide": "Ocultar"
       }
     }
   },
@@ -368,64 +368,64 @@
   },
   "dialogs": {
     "chartNotFound": {
-      "title": "",
-      "message": ""
+      "title": "Error al cargar la canción",
+      "message": "No existe ninguna canción con el ID: {id}"
     },
     "userNotFound": {
-      "title": "",
-      "message": ""
+      "title": "Error al cargar el usuario",
+      "message": "No existe ningún usuario con el ID: {id}"
     },
     "playlistNotFound": {
-      "title": "",
-      "message": ""
+      "title": "Error al cargar la playlist",
+      "message": "No existe ninguna playlist con el ID: {id}"
     },
     "selectFolder": {
-      "title": "",
-      "message": "",
-      "button": ""
+      "title": "Seleccionar carpeta",
+      "message": "Selecciona la carpeta que quieres abrir",
+      "button": "Abrir"
     },
     "selectMusicFile": {
-      "title": "",
-      "button": "",
-      "filter": ""
+      "title": "Seleccionar música del menú",
+      "button": "Seleccionar",
+      "filter": "Archivos de audio"
     }
   },
   "notifications": {
-    "downloadComplete": "",
-    "downloadFailed": "",
+    "downloadComplete": "Descarga completada",
+    "downloadFailed": "Error en la descarga",
     "queueFinished": {
-      "title": "",
-      "body": ""
+      "title": "Cola terminada",
+      "body": "Todas las canciones se descargaron o fallaron."
     }
   },
   "bigPicture": {
     "hints": {
-      "select": "",
-      "back": "",
-      "search": "",
-      "download": "",
-      "downloads": "",
-      "keyboard": "",
-      "confirm": "",
-      "page": "",
-      "menu": "",
-      "close": "",
-      "steamKeyboard": ""
+      "select": "Seleccionar",
+      "back": "Atrás",
+      "search": "Buscar",
+      "download": "Descargar",
+      "downloads": "Descargas",
+      "keyboard": "Teclado",
+      "confirm": "Confirmar",
+      "page": "Página",
+      "menu": "Menú",
+      "close": "Cerrar",
+      "steamKeyboard": "¿No aparece el teclado? Pulsa STEAM + X"
     },
     "home": {
-      "seeAll": ""
+      "seeAll": "Ver todo"
     },
     "search": {
-      "header": "",
-      "submit": "",
-      "cancel": ""
+      "header": "Buscar",
+      "submit": "Buscar",
+      "cancel": "Cancelar"
     },
     "chart": {
-      "queued": "",
-      "explicit": ""
+      "queued": "En cola",
+      "explicit": "Contenido explícito"
     },
     "account": {
-      "clearAll": ""
+      "clearAll": "Borrar todo"
     }
   }
 }
