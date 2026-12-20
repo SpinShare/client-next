@@ -9,19 +9,19 @@
       "placeholder": "Cerca chart, creatori o una playlist..."
     },
     "roomSync": {
-      "header": "",
-      "connected": "",
-      "outdated": "",
-      "disconnected": "",
-      "notInRoom": "",
-      "players": "",
-      "customsAllowed": "",
-      "customsNotAllowed": "",
-      "settingsHint": "",
+      "header": "Sincronizzazione lobby",
+      "connected": "Connesso a {host}",
+      "outdated": "Connesso, ma questo client non è aggiornato. Aggiorna il tuo client SpinShare",
+      "disconnected": "Non connesso. Controlla che \"lobby Websocket\" sia abilitato nelle impostazioni del gioco e che host/porta siano corretti",
+      "notInRoom": "Non in una lobby",
+      "players": "{count} / {max} giocatori",
+      "customsAllowed": "Chart custom consentiti",
+      "customsNotAllowed": "Chart custom non consentiti",
+      "settingsHint": "Puoi configurare il download/aggiornamento automatico dei chart nelle impostazioni",
       "track": {
-        "missing": "",
-        "notCustom": "",
-        "notOnSpinShare": ""
+        "missing": "Mancante",
+        "notCustom": "Non è un chart custom",
+        "notOnSpinShare": "Non presente su SpinShare"
       }
     },
     "auth": {
@@ -115,8 +115,8 @@
     },
     "play": "Gioca",
     "addToQueue": "Aggiungi alla coda",
-    "update": "",
-    "redownload": "",
+    "update": "Aggiorna",
+    "redownload": "Scarica di nuovo",
     "tabs": {
       "detail": "Dettaglio",
       "reviews": "Recensioni",
@@ -135,8 +135,8 @@
       "updated": "Aggiornato"
     },
     "dlc": {
-      "header": "",
-      "body": ""
+      "header": "DLC richiesto",
+      "body": "In futuro sarà necessario il DLC <strong>{title}</strong> per giocare questo chart."
     }
   },
   "playlist": {
@@ -180,7 +180,7 @@
     "hard": "Difficile",
     "expert": "Esperto",
     "xd": "XD",
-    "remixd": ""
+    "remixd": "RemiXD"
   },
   "library": {
     "header": "Libreria",
@@ -227,8 +227,8 @@
         "description": "Apri automaticamente la coda di download ogni volta che un nuovo chart è stato aggiunto alla coda"
       },
       "hideQueueDoneCheckmark": {
-        "label": "",
-        "description": ""
+        "label": "Nascondi la spunta della coda di download",
+        "description": "Nasconde la spunta sulla coda di download quando tutti i download sono completati"
       },
       "sfxEnabled": {
         "label": "Effetti sonori abilitati",
@@ -237,33 +237,33 @@
       "musicEnabled": {
         "label": "Musica del menu abilitata",
         "description": "Riproduci musica menu",
-        "credit": ""
+        "credit": "Musica di {artist}"
       },
       "musicTrack": {
-        "label": "",
-        "description": "",
-        "current": "",
-        "classic": "",
-        "custom": ""
+        "label": "Musica del menu",
+        "description": "Il brano riprodotto come musica del menu",
+        "current": "3.0",
+        "classic": "Classica (prima della 3.0)",
+        "custom": "Personalizzata"
       },
       "musicCustomPath": {
-        "label": "",
-        "description": "",
-        "placeholder": "",
-        "select": "",
-        "noFile": ""
+        "label": "Musica del menu personalizzata",
+        "description": "File audio riprodotto come musica del menu (ogg, mp3, wav, flac, m4a, opus)",
+        "placeholder": "Nessun file selezionato",
+        "select": "Seleziona",
+        "noFile": "Seleziona un file audio per riprodurre musica del menu personalizzata"
       },
       "musicVolume": {
-        "label": "",
-        "description": ""
+        "label": "Volume musica del menu",
+        "description": "Il volume della musica del menu"
       },
       "sfxVolume": {
-        "label": "",
-        "description": ""
+        "label": "Volume effetti sonori",
+        "description": "Il volume degli effetti sonori UI"
       },
       "previewVolume": {
-        "label": "",
-        "description": ""
+        "label": "Volume anteprima",
+        "description": "Il volume delle anteprime dei chart"
       }
     },
     "account": {
@@ -280,62 +280,62 @@
         "label": "Percorso custom",
         "description": "Percorso alla cartella dei chart",
         "placeholder": "Non ancora impostato",
-        "notAFolder": "",
+        "notAFolder": "Questo percorso non è una cartella valida.",
         "select": "Seleziona",
         "detect": "Rileva"
       },
       "libraryHashCache": {
-        "label": "",
-        "description": "",
-        "hours4": "",
-        "hours12": "",
-        "day1": "",
-        "days3": "",
-        "days7": ""
+        "label": "Intervallo di controllo aggiornamenti",
+        "description": "Per quanto tempo la libreria ricorda quali chart hanno aggiornamenti su SpinShare",
+        "hours4": "4 ore",
+        "hours12": "12 ore",
+        "day1": "1 giorno",
+        "days3": "3 giorni",
+        "days7": "7 giorni"
       }
     },
     "roomSync": {
-      "header": "",
+      "header": "Sincronizzazione lobby",
       "enabled": {
-        "label": "",
-        "description": ""
+        "label": "Abilita sincronizzazione lobby",
+        "description": "Abilita il supporto alle lobby online di Spin Rhythm XD e scarica o aggiorna automaticamente i chart necessari per la lobby"
       },
       "host": {
-        "label": "",
-        "description": "",
-        "placeholder": "",
-        "invalid": ""
+        "label": "Host del lobby Websocket",
+        "description": "Host e porta del server websocket della lobby",
+        "placeholder": "localhost:6767",
+        "invalid": "Usa il formato host:porta."
       },
       "autoDownload": {
-        "label": "",
-        "description": ""
+        "label": "Scarica chart automaticamente",
+        "description": "Scarica i chart della lobby che mancano nella tua libreria"
       },
       "autoUpdate": {
-        "label": "",
-        "description": ""
+        "label": "Aggiorna chart automaticamente",
+        "description": "Aggiorna i chart della lobby che non sono aggiornati nella tua libreria"
       }
     },
     "experimental": {
-      "header": "",
+      "header": "Sperimentale",
       "openDebugger": {
-        "label": "",
-        "description": "",
-        "open": ""
+        "label": "Apri debugger",
+        "description": "Apre gli strumenti per sviluppatori",
+        "open": "Apri debugger"
       }
     },
     "gamepad": {
       "mode": {
-        "label": "",
-        "description": "",
-        "auto": "",
-        "on": "",
-        "off": ""
+        "label": "Modalità gamepad (Big Picture)",
+        "description": "Un'interfaccia in stile console che puoi controllare completamente con un gamepad. \"Automatica\" la attiva su SteamOS e Steam Deck.",
+        "auto": "Automatica",
+        "on": "Attivata",
+        "off": "Disattivata"
       },
       "diagnostics": {
-        "label": "",
-        "description": "",
-        "show": "",
-        "hide": ""
+        "label": "Diagnostica controller",
+        "description": "Mostra quali controller rileva SpinShare. Utile se il tuo controller non funziona.",
+        "show": "Mostra",
+        "hide": "Nascondi"
       }
     }
   },
@@ -368,64 +368,64 @@
   },
   "dialogs": {
     "chartNotFound": {
-      "title": "",
-      "message": ""
+      "title": "Errore durante il caricamento del chart",
+      "message": "Non esiste nessun chart con l'ID: {id}"
     },
     "userNotFound": {
-      "title": "",
-      "message": ""
+      "title": "Errore durante il caricamento dell'utente",
+      "message": "Non esiste nessun utente con l'ID: {id}"
     },
     "playlistNotFound": {
-      "title": "",
-      "message": ""
+      "title": "Errore durante il caricamento della playlist",
+      "message": "Non esiste nessuna playlist con l'ID: {id}"
     },
     "selectFolder": {
-      "title": "",
-      "message": "",
-      "button": ""
+      "title": "Seleziona cartella",
+      "message": "Seleziona la cartella da aprire",
+      "button": "Apri"
     },
     "selectMusicFile": {
-      "title": "",
-      "button": "",
-      "filter": ""
+      "title": "Seleziona musica del menu",
+      "button": "Seleziona",
+      "filter": "File audio"
     }
   },
   "notifications": {
-    "downloadComplete": "",
-    "downloadFailed": "",
+    "downloadComplete": "Download completato",
+    "downloadFailed": "Download non riuscito",
     "queueFinished": {
-      "title": "",
-      "body": ""
+      "title": "Coda completata",
+      "body": "Tutti i chart sono stati scaricati o non sono riusciti."
     }
   },
   "bigPicture": {
     "hints": {
-      "select": "",
-      "back": "",
-      "search": "",
-      "download": "",
-      "downloads": "",
-      "keyboard": "",
-      "confirm": "",
-      "page": "",
-      "menu": "",
-      "close": "",
-      "steamKeyboard": ""
+      "select": "Seleziona",
+      "back": "Indietro",
+      "search": "Cerca",
+      "download": "Scarica",
+      "downloads": "Download",
+      "keyboard": "Tastiera",
+      "confirm": "Conferma",
+      "page": "Pagina",
+      "menu": "Menu",
+      "close": "Chiudi",
+      "steamKeyboard": "La tastiera non appare? Premi STEAM + X"
     },
     "home": {
-      "seeAll": ""
+      "seeAll": "Vedi tutto"
     },
     "search": {
-      "header": "",
-      "submit": "",
-      "cancel": ""
+      "header": "Cerca",
+      "submit": "Cerca",
+      "cancel": "Annulla"
     },
     "chart": {
-      "queued": "",
-      "explicit": ""
+      "queued": "In coda",
+      "explicit": "Contenuto esplicito"
     },
     "account": {
-      "clearAll": ""
+      "clearAll": "Cancella tutto"
     }
   }
 }
