@@ -1,6 +1,6 @@
 <template>
     <RouterLink
-        :to="`/chart/${song.id}`"
+        :to="isBigPicture && showUser ? `/user/${user.id}` : `/chart/${song.id}`"
         :class="`review-item`"
         v-interactable
     >
@@ -30,6 +30,7 @@
         </div>
         <UserItem
             :mini="true"
+            :linked="!isBigPicture"
             v-if="showUser"
             v-bind="user"
         />
@@ -45,6 +46,7 @@
 import ChartItem from '@/components/Charts/ChartItem.vue';
 import UserItem from '@/components/Users/UserItem.vue';
 import Remixicon from '@/components/Remixicon.vue';
+import { isBigPicture } from '@/modules/gamepad/state';
 
 const props = defineProps({
     id: {

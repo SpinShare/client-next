@@ -1,8 +1,9 @@
 <template>
-    <RouterLink
-        :to="`/user/${id}`"
-        :class="`user-item ${mini ? 'mini' : ''}`"
-        v-interactable
+    <component
+        :is="linked ? RouterLink : 'div'"
+        :to="linked ? `/user/${id}` : null"
+        :class="`user-item ${mini ? 'mini' : ''} ${linked ? '' : 'unlinked'}`"
+        v-interactable="linked"
     >
         <div
             class="avatar"
@@ -39,10 +40,11 @@
                 />
             </div>
         </div>
-    </RouterLink>
+    </component>
 </template>
 
 <script setup>
+import { RouterLink } from 'vue-router';
 import Remixicon from '@/components/Remixicon.vue';
 
 const props = defineProps({
@@ -53,6 +55,10 @@ const props = defineProps({
     mini: {
         type: Boolean,
         default: false,
+    },
+    linked: {
+        type: Boolean,
+        default: true,
     },
     username: {
         type: String,
@@ -111,8 +117,12 @@ const props = defineProps({
         }
     }
 
-    &:hover {
+    &:not(.unlinked):hover {
         @apply bg-base-300 dark:bg-base-800;
+    }
+
+    &.unlinked {
+        @apply cursor-default;
     }
 
     &.mini {
