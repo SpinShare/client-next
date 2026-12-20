@@ -17,6 +17,10 @@ import esMessages from '@/locales/es.json';
 import nlMessages from '@/locales/nl.json';
 import ruMessages from '@/locales/ru.json';
 import zhMessages from '@/locales/zh.json';
+import itMessages from '@/locales/it.json';
+import jaMessages from '@/locales/ja.json';
+import koMessages from '@/locales/ko.json';
+import ptMessages from '@/locales/pt.json';
 import speenMessages from '@/locales/speen.json';
 
 Sentry.init({
@@ -40,6 +44,10 @@ const i18n = createI18n({
         nl: nlMessages,
         ru: ruMessages,
         zh: zhMessages,
+        it: itMessages,
+        ja: jaMessages,
+        ko: koMessages,
+        pt: ptMessages,
         speen: speenMessages,
     },
 });

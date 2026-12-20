@@ -30,6 +30,10 @@
                 <option value="nl">Dutch</option>
                 <option value="ru">Russian</option>
                 <option value="zh">Chinese</option>
+                <option value="it">Italian</option>
+                <option value="ja">Japanese</option>
+                <option value="ko">Korean</option>
+                <option value="pt">Portuguese</option>
                 <option value="speen">SPEEN</option>
             </select>
         </SettingsItem>

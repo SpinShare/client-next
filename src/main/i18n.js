@@ -5,6 +5,10 @@ import esMessages from '../renderer/locales/es.json';
 import nlMessages from '../renderer/locales/nl.json';
 import ruMessages from '../renderer/locales/ru.json';
 import zhMessages from '../renderer/locales/zh.json';
+import itMessages from '../renderer/locales/it.json';
+import jaMessages from '../renderer/locales/ja.json';
+import koMessages from '../renderer/locales/ko.json';
+import ptMessages from '../renderer/locales/pt.json';
 import speenMessages from '../renderer/locales/speen.json';
 
 const messages = {
@@ -15,6 +19,10 @@ const messages = {
     nl: nlMessages,
     ru: ruMessages,
     zh: zhMessages,
+    it: itMessages,
+    ja: jaMessages,
+    ko: koMessages,
+    pt: ptMessages,
     speen: speenMessages,
 };
 
