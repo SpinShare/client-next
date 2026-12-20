@@ -14,7 +14,8 @@ import { UpdateManager } from './main/updates';
 import { translate } from './main/i18n';
 import { RoomSyncClient } from './main/roomSync';
 import { setupRoomSyncAutoDownload } from './main/roomSync/autoDownload';
-import { setupGamepadHandlers } from './main/gamepad';
+import { getPlatformInfo, setupGamepadHandlers, wantsBigPictureWindow } from './main/gamepad';
+import { relaunchOnX11IfNeeded } from './main/x11Relaunch';
 
 const MUSIC_MIME_TYPES = {
     ogg: 'audio/ogg',
@@ -54,24 +55,39 @@ if (process.defaultApp) {
     app.setAsDefaultProtocolClient('spinshare');
 }
 
+const platformInfo = getPlatformInfo();
+const isX11RelaunchParent = relaunchOnX11IfNeeded(platformInfo);
+
 // Only allow a single instance of the app
-const gotTheLock = app.requestSingleInstanceLock();
+const gotTheLock = !isX11RelaunchParent && app.requestSingleInstanceLock({ forceBigPicture: platformInfo.forceBigPicture, isSteamBigPicture: platformInfo.isSteamBigPicture });
 let mainWindow = null;
 
-if (!gotTheLock) {
+if (isX11RelaunchParent) {
+} else if (!gotTheLock) {
     app.quit();
 } else {
     // Someone tried to run a second instance, focus our window instead
-    app.on('second-instance', (event, commandLine, workingDirectory) => {
+    app.on('second-instance', (event, commandLine, workingDirectory, additionalData) => {
         // Handle the protocol URL if it exists
         const deepLinkUrl = getDeepLinkUrl(commandLine);
         if (deepLinkUrl) {
             handleDeepLink(deepLinkUrl);
         }
 
+        let platformChanged = false;
+        for (const key of ['forceBigPicture', 'isSteamBigPicture']) {
+            if (additionalData?.[key] && !platformInfo[key]) {
+                platformInfo[key] = true;
+                platformChanged = true;
+            }
+        }
+        if (platformChanged) mainWindow?.webContents.send('gamepad-platform-change', platformInfo);
+
         // Focus the main window if it exists
         if (mainWindow) {
             if (mainWindow.isMinimized()) mainWindow.restore();
+            if (platformChanged && wantsBigPictureWindow(platformInfo, settingsManager)) mainWindow.setFullScreen(true);
+            mainWindow.show();
             mainWindow.focus();
         }
     });
@@ -127,6 +143,8 @@ function handleDeepLink(url) {
 }
 
 const createWindow = () => {
+    const bigPictureWindow = wantsBigPictureWindow(platformInfo, settingsManager);
+
     mainWindow = new BrowserWindow({
         width: 1400,
         height: 850,
@@ -138,6 +156,21 @@ const createWindow = () => {
         },
         backgroundColor: '#1e1f24',
         autoHideMenuBar: true,
+        fullscreen: bigPictureWindow,
+        show: false,
+    });
+
+    mainWindow.once('ready-to-show', () => {
+        if (bigPictureWindow) mainWindow.setFullScreen(true);
+        mainWindow.show();
+        mainWindow.focus();
+    });
+
+    mainWindow.webContents.on('before-input-event', (event, input) => {
+        if (input.type === 'keyDown' && input.key === 'F11' && !input.alt && !input.control && !input.meta && !input.shift) {
+            event.preventDefault();
+            mainWindow.setFullScreen(!mainWindow.isFullScreen());
+        }
     });
 
     if (MAIN_WINDOW_VITE_DEV_SERVER_URL) {
@@ -184,6 +217,7 @@ app.on('open-url', (event, url) => {
 });
 
 app.whenReady().then(() => {
+    if (isX11RelaunchParent) return;
     mainWindow = createWindow();
 
     // Handle protocol URLs on Windows/Linux from startup
@@ -195,7 +229,7 @@ app.whenReady().then(() => {
     const apiClient = new SpinShareClient({ connectApiKey: AuthManager.connectAppApiKey });
     const authManager = new AuthManager(settingsManager, apiClient);
     setupApiHandlers(apiClient);
-    setupGamepadHandlers(() => mainWindow);
+    setupGamepadHandlers(() => mainWindow, platformInfo);
 
     /* Updates */
     const updateManager = new UpdateManager(settingsManager);
@@ -444,6 +478,7 @@ app.whenReady().then(() => {
         settingsManager.save();
         roomSync.applySettings();
         roomSyncAutoDownload.check();
+        if (wantsBigPictureWindow(platformInfo, settingsManager) && !mainWindow.isFullScreen()) mainWindow.setFullScreen(true);
     });
     ipcMain.handle('load-settings', (event) => {
         return settingsManager.load();

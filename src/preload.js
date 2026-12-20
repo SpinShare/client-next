@@ -176,6 +176,11 @@ contextBridge.exposeInMainWorld('spshGamepad', {
     openSteamKeyboard: () => ipcRenderer.invoke('open-steam-keyboard'),
     getZoomFactor: () => webFrame.getZoomFactor(),
     setZoomFactor: (factor) => webFrame.setZoomFactor(factor),
+    onPlatformChange: (callback) => {
+        const listener = (_, platform) => callback(platform);
+        ipcRenderer.on('gamepad-platform-change', listener);
+        return () => ipcRenderer.removeListener('gamepad-platform-change', listener);
+    },
     onNativeState: (callback) => {
         const listener = (_, state) => callback(state);
         ipcRenderer.on('gamepad-native-state', listener);

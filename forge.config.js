@@ -72,7 +72,7 @@ module.exports = {
                     modules: [],
                     finishArgs: [
                         '--socket=wayland',
-                        '--socket=fallback-x11',
+                        '--socket=x11',
                         '--share=ipc',
                         '--socket=pulseaudio',
                         '--filesystem=home',

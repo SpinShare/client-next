@@ -13,6 +13,8 @@ export const gamepadState = reactive({
         isGamescope: false,
         isSteamDeck: false,
         isLaunchedBySteam: false,
+        isSteamBigPicture: false,
+        steamEnv: {},
         nativeGamepadSupported: false,
     },
     inputMode: 'pointer',
@@ -34,7 +36,8 @@ export const isBigPicture = computed(() => {
     if (!gamepadState.experimental) return false;
     if (gamepadState.setting === 'on') return true;
     if (gamepadState.setting === 'off') return false;
-    return gamepadState.platform.isSteamOS || gamepadState.platform.isGamescope || gamepadState.platform.isSteamDeck;
+    const { platform } = gamepadState;
+    return platform.isSteamOS || platform.isGamescope || platform.isSteamDeck || platform.isSteamBigPicture;
 });
 
 /** The UI is designed for a 1280px wide viewport (Steam Deck) and scaled up uniformly on larger screens */
@@ -68,6 +71,9 @@ export async function initGamepadState(settingsManager) {
     } catch (error) {
         console.error('[Gamepad] Could not get platform info', error);
     }
+    window.spshGamepad.onPlatformChange((platform) => {
+        gamepadState.platform = platform;
+    });
     gamepadState.setting = (await settingsManager.get('gamepadUi')) || 'auto';
     gamepadState.experimental = !!(await settingsManager.get('showExperimentalSettings'));
 

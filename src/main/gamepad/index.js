@@ -430,28 +430,39 @@ export function getPlatformInfo() {
     const productName = isLinux ? readFileSafe('/sys/devices/virtual/dmi/id/product_name').trim() : '';
 
     const isSteamOS = env.SteamOS === '1' || osId === 'steamos';
-    const isGamescope = env.XDG_CURRENT_DESKTOP === 'gamescope' || !!env.GAMESCOPE_WAYLAND_DISPLAY || env.SteamGamepadUI === '1';
+    const isGamescope = env.XDG_CURRENT_DESKTOP === 'gamescope' || !!env.GAMESCOPE_WAYLAND_DISPLAY;
     const isSteamDeck = env.SteamDeck === '1' || (boardVendor === 'Valve' && ['Jupiter', 'Galileo'].includes(productName));
     const isLaunchedBySteam = !!(env.SteamAppId || env.SteamGameId || env.SteamClientLaunch) || isGamescope;
+    const isSteamBigPicture = env.SteamGamepadUI === '1' || env.SteamTenfoot === '1';
 
     return {
         platform: process.platform,
-        // Launch option to always start in Big Picture mode
         forceBigPicture: process.argv.includes('--big-picture'),
         isSteamOS,
         isGamescope,
         isSteamDeck,
         isLaunchedBySteam,
+        isSteamBigPicture,
+        steamEnv: {
+            SteamGamepadUI: env.SteamGamepadUI ?? null,
+            SteamTenfoot: env.SteamTenfoot ?? null,
+        },
         nativeGamepadSupported: isLinux,
     };
 }
 
+export function wantsBigPictureWindow(platformInfo, settingsManager) {
+    if (platformInfo.forceBigPicture) return true;
+    if (!settingsManager.get('showExperimentalSettings') || settingsManager.get('gamepadUi') !== 'auto') return false;
+    return platformInfo.isSteamBigPicture || platformInfo.isGamescope;
+}
+
 /**
  * @param {() => import('electron').BrowserWindow} getWindow
+ * @param {ReturnType<typeof getPlatformInfo>} platformInfo
  */
-export function setupGamepadHandlers(getWindow) {
+export function setupGamepadHandlers(getWindow, platformInfo = getPlatformInfo()) {
     const reader = new NativeGamepadReader();
-    const platformInfo = getPlatformInfo();
     console.log('[Gamepad] Platform:', JSON.stringify(platformInfo));
 
     reader.on('state', (state) => {

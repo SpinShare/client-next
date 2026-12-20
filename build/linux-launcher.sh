@@ -48,4 +48,8 @@ if ! userns_available && ! suid_sandbox_available; then
     set -- --no-sandbox "$@"
 fi
 
+if { [ "$SteamGamepadUI" = "1" ] || [ "$SteamTenfoot" = "1" ] || [ "$XDG_CURRENT_DESKTOP" = "gamescope" ] || [ -n "$GAMESCOPE_WAYLAND_DISPLAY" ]; } && [ -n "$DISPLAY" ]; then
+    set -- --ozone-platform=x11 "$@"
+fi
+
 exec "$here/spinshare-client-next.bin" "$@"

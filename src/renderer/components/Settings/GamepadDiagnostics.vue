@@ -25,6 +25,7 @@ async function update() {
     lines.push(`Gaming Mode:    ${platform.isGamescope}`);
     lines.push(`Steam Deck:     ${platform.isSteamDeck}`);
     lines.push(`Steam launch:   ${platform.isLaunchedBySteam}`);
+    lines.push(`Steam BP launch: ${platform.isSteamBigPicture} (SteamGamepadUI=${platform.steamEnv?.SteamGamepadUI ?? '-'}, SteamTenfoot=${platform.steamEnv?.SteamTenfoot ?? '-'})`);
     lines.push(`Setting:        ${gamepadState.setting} (Big Picture ${isBigPicture.value ? 'on' : 'off'}, experimental ${gamepadState.experimental ? 'on' : 'off'})`);
     lines.push(`Window focused: ${renderer.windowFocused}`);
     lines.push('');
