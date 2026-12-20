@@ -165,9 +165,8 @@ const router = VueRouter.createRouter({
     routes,
 });
 
-router.beforeEach((_to, from, next) => {
+router.beforeEach((_to, from) => {
     router.from = from;
-    next();
 });
 
 export default router;
