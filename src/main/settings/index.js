@@ -100,15 +100,17 @@ export class SettingsManager {
             return path.join(app.getPath('appData'), 'Super Spin Digital', 'Spin Rhythm XD', 'Custom');
         }
         if (system === 'linux') {
-            const linuxHomedir = homedir();
-            const nativeLinuxFolder = path.join(linuxHomedir, '.config', 'unity3d', 'Super Spin Digital', 'Spin Rhythm XD', 'Custom');
-            const protonFolder = path.join(linuxHomedir, '.local', 'share', 'Steam', 'steamapps', 'compatdata', '1058830', 'pfx', 'drive_c', 'users', 'steamuser', 'AppData', 'LocalLow', 'Super Spin Digital', 'Spin Rhythm XD', 'Custom');
-
-            if (fs.existsSync(nativeLinuxFolder)) {
-                return nativeLinuxFolder;
-            } else {
-                return protonFolder;
-            }
+            return SettingsManager.getLinuxCustomsPath(homedir());
         }
+    }
+
+    static getLinuxCustomsPath(linuxHomedir) {
+        const nativeFolder = (steamHome) => path.join(steamHome, '.config', 'unity3d', 'Super Spin Digital', 'Spin Rhythm XD', 'Custom');
+        const protonFolder = (steamHome) => path.join(steamHome, '.local', 'share', 'Steam', 'steamapps', 'compatdata', '1058830', 'pfx', 'drive_c', 'users', 'steamuser', 'AppData', 'LocalLow', 'Super Spin Digital', 'Spin Rhythm XD', 'Custom');
+        // The Steam Flatpak uses this folder as its home directory
+        const flatpakSteamHome = path.join(linuxHomedir, '.var', 'app', 'com.valvesoftware.Steam');
+
+        const candidates = [nativeFolder(linuxHomedir), protonFolder(linuxHomedir), nativeFolder(flatpakSteamHome), protonFolder(flatpakSteamHome)];
+        return candidates.find((folder) => fs.existsSync(folder)) ?? protonFolder(linuxHomedir);
     }
 }

@@ -4,6 +4,8 @@ const fs = require('node:fs/promises');
 const path = require('node:path');
 
 const LINUX_EXECUTABLE = 'spinshare-client-next';
+const FLATPAK_STEAM_HOME = '~/.var/app/com.valvesoftware.Steam';
+const SRXD_STEAM_APP_ID = '1058830';
 
 module.exports = {
     packagerConfig: {
@@ -45,6 +47,7 @@ module.exports = {
                     productName: 'SpinShare',
                     genericName: 'SpinShare Client',
                     categories: ['Audio', 'Game'],
+                    mimeType: ['x-scheme-handler/spinshare'],
                     icon: './src/renderer/assets/images/icon.png',
                 },
             },
@@ -67,7 +70,21 @@ module.exports = {
                     base: 'org.electronjs.Electron2.BaseApp',
                     baseVersion: '26.08',
                     modules: [],
-                    finishArgs: ['--socket=x11', '--share=ipc', '--device=dri', '--socket=pulseaudio', '--filesystem=home', '--env=TMPDIR=/var/tmp', '--share=network', '--talk-name=org.freedesktop.Notifications', '--device=all', '--filesystem=/run/udev:ro', '--filesystem=/run/media', '--filesystem=/media'],
+                    finishArgs: [
+                        '--socket=x11',
+                        '--share=ipc',
+                        '--socket=pulseaudio',
+                        '--filesystem=home',
+                        `--filesystem=${FLATPAK_STEAM_HOME}/.local/share/Steam/steamapps/compatdata/${SRXD_STEAM_APP_ID}`,
+                        `--filesystem=${FLATPAK_STEAM_HOME}/.config/unity3d`,
+                        '--env=TMPDIR=/var/tmp',
+                        '--share=network',
+                        '--talk-name=org.freedesktop.Notifications',
+                        '--device=all',
+                        '--filesystem=/run/udev:ro',
+                        '--filesystem=/run/media',
+                        '--filesystem=/media',
+                    ],
                 },
             },
         },
