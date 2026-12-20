@@ -2,430 +2,430 @@
   "header": {
     "search": {
       "type": {
-        "charts": "",
-        "playlists": "",
-        "users": ""
+        "charts": "譜面",
+        "playlists": "プレイリスト",
+        "users": "ユーザー"
       },
-      "placeholder": ""
+      "placeholder": "譜面、譜面制作者、プレイリストを検索..."
     },
     "roomSync": {
-      "header": "",
-      "connected": "",
-      "outdated": "",
-      "disconnected": "",
-      "notInRoom": "",
-      "players": "",
-      "customsAllowed": "",
-      "customsNotAllowed": "",
-      "settingsHint": "",
+      "header": "ルーム同期",
+      "connected": "{host} に接続済み",
+      "outdated": "接続済みですが、このクライアントは古いバージョンです。SpinShare クライアントをアップデートしてください",
+      "disconnected": "接続されていません。ゲーム設定で「Room Websocket」が有効になっているか、ホスト/ポートが正しいかを確認してください",
+      "notInRoom": "ルームに参加していません",
+      "players": "{count} / {max} 人",
+      "customsAllowed": "カスタム譜面可",
+      "customsNotAllowed": "カスタム譜面不可",
+      "settingsHint": "譜面の自動ダウンロード/アップデートは設定から設定できます",
       "track": {
-        "missing": "",
-        "notCustom": "",
-        "notOnSpinShare": ""
+        "missing": "未所持",
+        "notCustom": "カスタム譜面ではありません",
+        "notOnSpinShare": "SpinShare にありません"
       }
     },
     "auth": {
-      "login": "",
-      "logout": "",
-      "upload": "",
-      "profile": "",
-      "charts": "",
-      "reviews": "",
-      "playlists": "",
-      "spinPlays": "",
+      "login": "ログイン",
+      "logout": "ログアウト",
+      "upload": "アップロード",
+      "profile": "プロフィール",
+      "charts": "譜面",
+      "reviews": "レビュー",
+      "playlists": "プレイリスト",
+      "spinPlays": "SpinPlays",
       "notifications": {
-        "header": "",
-        "noNotifications": "",
-        "newReview": "",
-        "newSpinPlay": "",
-        "receivedCard": ""
+        "header": "通知",
+        "noNotifications": "通知はありません",
+        "newReview": "{username} さんがあなたの譜面「{title}」をレビューしました",
+        "newSpinPlay": "{username} さんがあなたの譜面「{title}」に SpinPlay を追加しました",
+        "receivedCard": "プロフィールカード「{card}」を受け取りました"
       }
     }
   },
   "sidebar": {
-    "frontpage": "",
-    "newest": "",
-    "updated": "",
-    "hotThisWeek": "",
-    "hotThisMonth": "",
-    "library": "",
-    "toggleSidebar": "",
+    "frontpage": "トップページ",
+    "newest": "新着",
+    "updated": "更新",
+    "hotThisWeek": "今週の人気",
+    "hotThisMonth": "今月の人気",
+    "library": "ライブラリ",
+    "toggleSidebar": "サイドバーの切り替え",
     "downloadQueue": {
-      "downloads": "",
-      "header": "",
-      "noDownloads": ""
+      "downloads": "ダウンロード",
+      "header": "ダウンロードキュー ({count})",
+      "noDownloads": "キューにダウンロードはありません。"
     },
-    "settings": ""
+    "settings": "設定"
   },
   "connect": {
     "login": {
-      "header": "",
-      "body": ""
+      "header": "アカウントにログイン",
+      "body": "{link} にアクセスして、アカウントにログインしてください。"
     },
     "code": {
-      "header": "",
-      "body": "",
-      "link_label": ""
+      "header": "接続コードを確認",
+      "body": "{link}をクリックするか、右上のプロフィール画像をクリックして<strong>Settings</strong>を開きます。<strong>Connect</strong>タブで接続コードを確認してください。",
+      "link_label": "こちら"
     },
     "input": {
-      "header": "",
-      "body": "",
-      "placeholder": "",
-      "login": "",
-      "errorIncorrect": "",
-      "errorServer": ""
+      "header": "接続コードを入力",
+      "body": "下に接続コードを入力し、<strong>アカウントにログイン</strong>をクリックしてください。",
+      "placeholder": "接続コード...",
+      "login": "アカウントにログイン",
+      "errorIncorrect": "接続コードが正しくありません。もう一度お試しください。",
+      "errorServer": "ログインできませんでした。しばらくしてからもう一度お試しください。"
     }
   },
   "discover": {
     "promos": {
-      "header": ""
+      "header": "ディスカバー"
     },
     "featured": {
-      "header": "",
-      "seeMore": ""
+      "header": "ピックアップ",
+      "seeMore": "もっと見る"
     },
-    "previousPage": "",
-    "nextPage": ""
+    "previousPage": "前のページ",
+    "nextPage": "次のページ"
   },
   "user": {
-    "supporter": "",
-    "verified": "",
+    "supporter": "サポーター",
+    "verified": "認証済み",
     "tabs": {
-      "detail": "",
-      "charts": "",
-      "reviews": "",
-      "playlists": "",
-      "spinPlays": ""
+      "detail": "詳細",
+      "charts": "譜面 ({count})",
+      "reviews": "レビュー ({count})",
+      "playlists": "プレイリスト ({count})",
+      "spinPlays": "SpinPlays ({count})"
     },
-    "noCards": "",
-    "noCharts": "",
-    "noReviews": "",
-    "noSpinPlays": ""
+    "noCards": "まだカードを受け取っていません。",
+    "noCharts": "まだ譜面をアップロードしていません。",
+    "noReviews": "まだレビューを書いていません。",
+    "noSpinPlays": "まだ SpinPlay をアップロードしていません。"
   },
   "chart": {
-    "explicitLabel": "",
-    "noDescription": "",
-    "noPlaylists": "",
-    "noReviews": "",
-    "noSpinPlays": "",
+    "explicitLabel": "過激な表現を含むコンテンツ – カーソルを合わせると表示",
+    "noDescription": "説明はまだありません。",
+    "noPlaylists": "まだどのプレイリストにも追加されていません。",
+    "noReviews": "レビューはまだありません。",
+    "noSpinPlays": "SpinPlay はまだありません。",
     "status": {
-      "local": "",
-      "installed": "",
-      "outOfDate": ""
+      "local": "ローカル",
+      "installed": "インストール済み",
+      "outOfDate": "要アップデート"
     },
-    "play": "",
-    "addToQueue": "",
-    "update": "",
-    "redownload": "",
+    "play": "プレイ",
+    "addToQueue": "キューに追加",
+    "update": "アップデート",
+    "redownload": "再ダウンロード",
     "tabs": {
-      "detail": "",
-      "reviews": "",
-      "playlists": "",
-      "spinPlays": ""
+      "detail": "詳細",
+      "reviews": "レビュー",
+      "playlists": "プレイリスト",
+      "spinPlays": "SpinPlays"
     },
     "playDialog": {
-      "header": "",
-      "body": "",
-      "close": ""
+      "header": "プレイ",
+      "body": "難易度を選択すると Spin Rhythm XD が起動し、すぐに<strong>{title}</strong>をプレイできます。",
+      "close": "閉じる"
     },
     "statistics": {
-      "views": "",
-      "downloads": "",
-      "uploaded": "",
-      "updated": ""
+      "views": "閲覧数",
+      "downloads": "ダウンロード数",
+      "uploaded": "アップロード日",
+      "updated": "更新日"
     },
     "dlc": {
-      "header": "",
-      "body": ""
+      "header": "DLC が必要です",
+      "body": "今後、この譜面をプレイするには DLC<strong>{title}</strong>が必要になります。"
     }
   },
   "playlist": {
-    "official": "",
-    "count": "",
-    "addToQueue": "",
-    "withChartsBy": ""
+    "official": "公式",
+    "count": "{count} 譜面",
+    "addToQueue": "キューに追加",
+    "withChartsBy": "参加譜面制作者"
   },
   "review": {
-    "noComment": "",
-    "recommended": "",
+    "noComment": "コメントなし。",
+    "recommended": "おすすめ",
     "yourReview": {
-      "header": "",
-      "noReview": "",
+      "header": "あなたのレビュー",
+      "noReview": "この譜面のレビューはまだ書いていません。",
       "actions": {
-        "write": "",
-        "edit": "",
-        "remove": ""
+        "write": "レビューを書く",
+        "edit": "レビューを編集",
+        "remove": "レビューを削除"
       }
     },
     "overlay": {
-      "header": "",
-      "commentPlaceholder": "",
-      "recommendedLabel": "",
-      "save": "",
-      "close": ""
+      "header": "レビューを追加/編集",
+      "commentPlaceholder": "ここにコメントを入力...",
+      "recommendedLabel": "この譜面を他の人におすすめしますか？",
+      "save": "保存",
+      "close": "閉じる"
     }
   },
   "search": {
-    "minimumDifficulty": "",
-    "maximumDifficulty": "",
-    "explicit": "",
-    "apply": "",
-    "noChartResults": "",
-    "noPlaylistResults": "",
-    "noUserResults": ""
+    "minimumDifficulty": "最低難易度",
+    "maximumDifficulty": "最高難易度",
+    "explicit": "過激な表現",
+    "apply": "適用",
+    "noChartResults": "譜面が見つかりません。別の検索ワードを試すか、上のフィルターを調整してください。",
+    "noPlaylistResults": "プレイリストが見つかりません。別の検索ワードをお試しください。",
+    "noUserResults": "ユーザーが見つかりません。別の検索ワードをお試しください。"
   },
   "difficulty": {
-    "easy": "",
-    "normal": "",
-    "hard": "",
-    "expert": "",
-    "xd": "",
-    "remixd": ""
+    "easy": "Easy",
+    "normal": "Normal",
+    "hard": "Hard",
+    "expert": "Expert",
+    "xd": "XD",
+    "remixd": "RemiXD"
   },
   "library": {
-    "header": "",
-    "open": "",
-    "rebuild": "",
-    "noCharts": ""
+    "header": "ライブラリ",
+    "open": "開く",
+    "rebuild": "再構築",
+    "noCharts": "譜面が見つかりません。キャッシュを再構築するか、譜面をダウンロードしてください。"
   },
   "updateToast": {
-    "header": "",
-    "body": "",
+    "header": "アップデートがあります",
+    "body": "最新バージョンにアップデートして、新機能やバグ修正を入手しましょう。",
     "actions": {
-      "get": "",
-      "later": ""
+      "get": "アップデートする",
+      "later": "後で"
     }
   },
   "settings": {
     "general": {
-      "header": "",
-      "version": "",
-      "checkForUpdates": "",
-      "getUpdate": "",
+      "header": "一般",
+      "version": "バージョン {version}",
+      "checkForUpdates": "アップデートを確認",
+      "getUpdate": "アップデートする",
       "theme": {
-        "label": "",
-        "dark": "",
-        "light": ""
+        "label": "テーマ",
+        "dark": "ダークモード",
+        "light": "ライトモード"
       },
       "language": {
-        "label": "",
-        "description": ""
+        "label": "言語",
+        "description": "翻訳: Crowdin"
       }
     },
     "interface": {
-      "header": "",
+      "header": "インターフェース",
       "showExplicit": {
-        "label": "",
-        "description": ""
+        "label": "過激な表現を表示",
+        "description": "過激な表現を含む譜面のメタデータのぼかしを自動的に解除します"
       },
       "downloadNotifications": {
-        "label": "",
-        "description": ""
+        "label": "ダウンロード通知",
+        "description": "譜面のダウンロード完了時やキューの完了時に通知します"
       },
       "openDownloadQueue": {
-        "label": "",
-        "description": ""
+        "label": "ダウンロードキューを開く",
+        "description": "新しい譜面がキューに追加されたときに、ダウンロードキューを自動的に開きます"
       },
       "hideQueueDoneCheckmark": {
-        "label": "",
-        "description": ""
+        "label": "ダウンロードキューのチェックマークを非表示",
+        "description": "すべてのダウンロードが完了した後、ダウンロードキューのチェックマークを非表示にします"
       },
       "sfxEnabled": {
-        "label": "",
-        "description": ""
+        "label": "効果音を有効化",
+        "description": "UI の効果音を再生します"
       },
       "musicEnabled": {
-        "label": "",
-        "description": "",
-        "credit": ""
+        "label": "メニュー音楽を有効化",
+        "description": "メニュー音楽を再生します",
+        "credit": "音楽: {artist}"
       },
       "musicTrack": {
-        "label": "",
-        "description": "",
-        "current": "",
-        "classic": "",
-        "custom": ""
+        "label": "メニュー音楽",
+        "description": "メニュー音楽として再生する曲",
+        "current": "3.0",
+        "classic": "クラシック (3.0 以前)",
+        "custom": "カスタム"
       },
       "musicCustomPath": {
-        "label": "",
-        "description": "",
-        "placeholder": "",
-        "select": "",
-        "noFile": ""
+        "label": "カスタムメニュー音楽",
+        "description": "メニュー音楽として再生する音声ファイル (ogg, mp3, wav, flac, m4a, opus)",
+        "placeholder": "ファイルが選択されていません",
+        "select": "選択",
+        "noFile": "音声ファイルを選択すると、カスタムメニュー音楽を再生できます"
       },
       "musicVolume": {
-        "label": "",
-        "description": ""
+        "label": "メニュー音楽の音量",
+        "description": "メニュー音楽の音量を調整します"
       },
       "sfxVolume": {
-        "label": "",
-        "description": ""
+        "label": "効果音の音量",
+        "description": "UI 効果音の音量を調整します"
       },
       "previewVolume": {
-        "label": "",
-        "description": ""
+        "label": "プレビュー音楽の音量",
+        "description": "譜面プレビューの音量を調整します"
       }
     },
     "account": {
-      "header": "",
+      "header": "アカウント",
       "logout": {
-        "label": "",
-        "description": "",
-        "logout": ""
+        "label": "ログアウト",
+        "description": "ログアウト後は、spinsha.re で「SpinShare Next」へのアクセス許可も取り消してください",
+        "logout": "ログアウト"
       }
     },
     "game": {
-      "header": "",
+      "header": "ゲーム",
       "pathCustoms": {
-        "label": "",
-        "description": "",
-        "placeholder": "",
-        "notAFolder": "",
-        "select": "",
-        "detect": ""
+        "label": "カスタム譜面のパス",
+        "description": "カスタム譜面フォルダーへのパス",
+        "placeholder": "未設定",
+        "notAFolder": "このパスは有効なフォルダーではありません。",
+        "select": "選択",
+        "detect": "自動検出"
       },
       "libraryHashCache": {
-        "label": "",
-        "description": "",
-        "hours4": "",
-        "hours12": "",
-        "day1": "",
-        "days3": "",
-        "days7": ""
+        "label": "アップデート確認の間隔",
+        "description": "SpinShare 上で更新がある譜面をライブラリが記憶しておく期間",
+        "hours4": "4 時間",
+        "hours12": "12 時間",
+        "day1": "1 日",
+        "days3": "3 日",
+        "days7": "7 日"
       }
     },
     "roomSync": {
-      "header": "",
+      "header": "ルーム同期",
       "enabled": {
-        "label": "",
-        "description": ""
+        "label": "ルーム同期を有効化",
+        "description": "Spin Rhythm XD のオンラインルームに対応し、ルームに必要な譜面を自動的にダウンロード・アップデートします"
       },
       "host": {
-        "label": "",
-        "description": "",
-        "placeholder": "",
-        "invalid": ""
+        "label": "Room Websocket ホスト",
+        "description": "Room Websocket サーバーのホストとポート",
+        "placeholder": "localhost:6767",
+        "invalid": "host:port の形式で入力してください。"
       },
       "autoDownload": {
-        "label": "",
-        "description": ""
+        "label": "譜面を自動ダウンロード",
+        "description": "ライブラリにないルームの譜面をダウンロードします"
       },
       "autoUpdate": {
-        "label": "",
-        "description": ""
+        "label": "譜面を自動アップデート",
+        "description": "ライブラリ内で古くなっているルームの譜面をアップデートします"
       }
     },
     "experimental": {
-      "header": "",
+      "header": "実験的機能",
       "openDebugger": {
-        "label": "",
-        "description": "",
-        "open": ""
+        "label": "デバッガーを開く",
+        "description": "開発者ツールを開きます",
+        "open": "デバッガーを開く"
       }
     },
     "gamepad": {
       "mode": {
-        "label": "",
-        "description": "",
-        "auto": "",
-        "on": "",
-        "off": ""
+        "label": "ゲームパッドモード (Big Picture)",
+        "description": "ゲームパッドだけで操作できるコンソール風のインターフェースです。「自動」では SteamOS と Steam Deck で有効になります。",
+        "auto": "自動",
+        "on": "オン",
+        "off": "オフ"
       },
       "diagnostics": {
-        "label": "",
-        "description": "",
-        "show": "",
-        "hide": ""
+        "label": "コントローラー診断",
+        "description": "SpinShare が認識しているコントローラーを表示します。コントローラーが動作しない場合に役立ちます。",
+        "show": "表示",
+        "hide": "非表示"
       }
     }
   },
   "setup": {
     "introduction": {
-      "body": ""
+      "body": "SpinShare デスクトップクライアントをダウンロードしていただきありがとうございます！SpinShare コミュニティから譜面をダウンロードする前に、初期設定を行いましょう。"
     },
     "general": {
-      "header": ""
+      "header": "一般設定"
     },
     "game": {
-      "header": "",
-      "tip": ""
+      "header": "ゲーム設定",
+      "tip": "ヒント: カスタム譜面を別のフォルダーや別のドライブに保存するには、Steam の起動オプションに {code} を追加してください。"
     },
     "cache": {
-      "header": "",
-      "body": "",
-      "explanation": "",
-      "timeNeeded": "",
-      "tip": "",
-      "analyze": "",
-      "done": ""
+      "header": "ライブラリキャッシュ",
+      "body": "譜面がインストール済みかどうか、アップデートがあるかどうかをすばやく表示するために、キャッシュを作成する必要があります。",
+      "explanation": "このキャッシュはゲームのカスタム譜面フォルダーを調べ、既存のすべての譜面をまとめた小さなテキストファイルを作成します。また、アルバムアートの小さなサムネイルも作成するため、多くの譜面をインストールしていても快適に閲覧できます。",
+      "timeNeeded": "Spin Rhythm XD のカスタム譜面をまだインストールしていない場合、この手順はすぐに終わります。ライブラリが非常に大きい場合は、最大 1 分ほどかかることがあります。",
+      "tip": "ヒント: ライブラリはライブラリタブからいつでも再分析できます。",
+      "analyze": "ライブラリを分析",
+      "done": "準備完了！"
     },
     "done": {
-      "header": "",
-      "body": "",
-      "tip": "",
-      "welcome": ""
+      "header": "完了しました！",
+      "body": "これで SpinShare デスクトップクライアントの設定が完了しました。Spin Rhythm XD 向けに作られた何千ものカスタム譜面まで、あとワンクリックです。",
+      "tip": "ヒント: 右上をクリックするとアカウントにログインできます。ログインすると、ウェブサイトを使わずに譜面のレビューやプレイリストへの追加を手軽に行えます。今後は自分のカスタム譜面をアップロードすることもできるようになります。",
+      "welcome": "それでは、<strong>リズムの次元</strong>へ飛び込みましょう！"
     }
   },
   "dialogs": {
     "chartNotFound": {
-      "title": "",
-      "message": ""
+      "title": "譜面の読み込みエラー",
+      "message": "ID: {id} の譜面は存在しません"
     },
     "userNotFound": {
-      "title": "",
-      "message": ""
+      "title": "ユーザーの読み込みエラー",
+      "message": "ID: {id} のユーザーは存在しません"
     },
     "playlistNotFound": {
-      "title": "",
-      "message": ""
+      "title": "プレイリストの読み込みエラー",
+      "message": "ID: {id} のプレイリストは存在しません"
     },
     "selectFolder": {
-      "title": "",
-      "message": "",
-      "button": ""
+      "title": "フォルダーを選択",
+      "message": "開くフォルダーを選択してください",
+      "button": "開く"
     },
     "selectMusicFile": {
-      "title": "",
-      "button": "",
-      "filter": ""
+      "title": "メニュー音楽を選択",
+      "button": "選択",
+      "filter": "音声ファイル"
     }
   },
   "notifications": {
-    "downloadComplete": "",
-    "downloadFailed": "",
+    "downloadComplete": "ダウンロード完了",
+    "downloadFailed": "ダウンロード失敗",
     "queueFinished": {
-      "title": "",
-      "body": ""
+      "title": "キュー完了",
+      "body": "すべての譜面のダウンロードが完了または失敗しました。"
     }
   },
   "bigPicture": {
     "hints": {
-      "select": "",
-      "back": "",
-      "search": "",
-      "download": "",
-      "downloads": "",
-      "keyboard": "",
-      "confirm": "",
-      "page": "",
-      "menu": "",
-      "close": "",
-      "steamKeyboard": ""
+      "select": "選択",
+      "back": "戻る",
+      "search": "検索",
+      "download": "ダウンロード",
+      "downloads": "ダウンロード",
+      "keyboard": "キーボード",
+      "confirm": "決定",
+      "page": "ページ",
+      "menu": "メニュー",
+      "close": "閉じる",
+      "steamKeyboard": "キーボードが表示されない場合は STEAM + X を押してください"
     },
     "home": {
-      "seeAll": ""
+      "seeAll": "すべて表示"
     },
     "search": {
-      "header": "",
-      "submit": "",
-      "cancel": ""
+      "header": "検索",
+      "submit": "検索",
+      "cancel": "キャンセル"
     },
     "chart": {
-      "queued": "",
-      "explicit": ""
+      "queued": "キュー追加済み",
+      "explicit": "過激な表現を含むコンテンツ"
     },
     "account": {
-      "clearAll": ""
+      "clearAll": "すべてクリア"
     }
   }
 }
