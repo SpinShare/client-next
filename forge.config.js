@@ -71,7 +71,8 @@ module.exports = {
                     baseVersion: '26.08',
                     modules: [],
                     finishArgs: [
-                        '--socket=x11',
+                        '--socket=wayland',
+                        '--socket=fallback-x11',
                         '--share=ipc',
                         '--socket=pulseaudio',
                         '--filesystem=home',
