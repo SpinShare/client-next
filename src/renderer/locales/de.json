@@ -294,26 +294,29 @@
         "days7": ""
       }
     },
-    "experimental": {
+    "roomSync": {
       "header": "",
-      "roomSyncEnabled": {
+      "enabled": {
         "label": "",
         "description": ""
       },
-      "roomSyncHost": {
+      "host": {
         "label": "",
         "description": "",
         "placeholder": "",
         "invalid": ""
       },
-      "roomSyncAutoDownload": {
+      "autoDownload": {
         "label": "",
         "description": ""
       },
-      "roomSyncAutoUpdate": {
+      "autoUpdate": {
         "label": "",
         "description": ""
-      },
+      }
+    },
+    "experimental": {
+      "header": "",
       "openDebugger": {
         "label": "",
         "description": "",
@@ -321,7 +324,6 @@
       }
     },
     "gamepad": {
-      "header": "",
       "mode": {
         "label": "",
         "description": "",
