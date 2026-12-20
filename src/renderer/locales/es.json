@@ -8,6 +8,22 @@
       },
       "placeholder": "Busca una canción, usuario o lista de reproducción..."
     },
+    "roomSync": {
+      "header": "Sincronización de sala",
+      "connected": "Conectado a {host}",
+      "outdated": "Conectado, pero este cliente está desactualizado. Por favor, actualiza tu cliente de SpinShare",
+      "disconnected": "No conectado. Comprueba que \"Room Websocket\" esté activado en los ajustes del juego y que el host/puerto sean correctos",
+      "notInRoom": "No estás en una sala",
+      "players": "{count} / {max} jugadores",
+      "customsAllowed": "Canciones personalizadas permitidas",
+      "customsNotAllowed": "Canciones personalizadas no permitidas",
+      "settingsHint": "Puedes configurar la descarga/actualización automática de canciones en los ajustes",
+      "track": {
+        "missing": "Falta",
+        "notCustom": "No es una canción personalizada",
+        "notOnSpinShare": "No está en SpinShare"
+      }
+    },
     "auth": {
       "login": "Ingresar",
       "logout": "Salir",
@@ -277,6 +293,50 @@
         "days3": "3 días",
         "days7": "7 días"
       }
+    },
+    "roomSync": {
+      "header": "Sincronización de sala",
+      "enabled": {
+        "label": "Activar sincronización de sala",
+        "description": "Activa la compatibilidad con las salas online de Spin Rhythm XD y descarga o actualiza automáticamente las canciones necesarias para la sala"
+      },
+      "host": {
+        "label": "Host del websocket de la sala",
+        "description": "Host y puerto del servidor websocket de la sala",
+        "placeholder": "localhost:6767",
+        "invalid": "Usa el formato host:puerto."
+      },
+      "autoDownload": {
+        "label": "Descargar canciones automáticamente",
+        "description": "Descarga las canciones de la sala que faltan en tu biblioteca"
+      },
+      "autoUpdate": {
+        "label": "Actualizar canciones automáticamente",
+        "description": "Actualiza las canciones de la sala que están desactualizadas en tu biblioteca"
+      }
+    },
+    "experimental": {
+      "header": "Experimental",
+      "openDebugger": {
+        "label": "Abrir depurador",
+        "description": "Abre las herramientas de desarrollo",
+        "open": "Abrir depurador"
+      }
+    },
+    "gamepad": {
+      "mode": {
+        "label": "Modo mando (Big Picture)",
+        "description": "Una interfaz tipo consola que puedes controlar completamente con un mando. \"Automático\" la activa en SteamOS y en Steam Deck.",
+        "auto": "Automático",
+        "on": "Activado",
+        "off": "Desactivado"
+      },
+      "diagnostics": {
+        "label": "Diagnóstico de mandos",
+        "description": "Muestra qué mandos detecta SpinShare. Útil si tu mando no funciona.",
+        "show": "Mostrar",
+        "hide": "Ocultar"
+      }
     }
   },
   "setup": {
@@ -336,6 +396,36 @@
     "queueFinished": {
       "title": "Cola terminada",
       "body": "Todas las canciones se descargaron o fallaron."
+    }
+  },
+  "bigPicture": {
+    "hints": {
+      "select": "Seleccionar",
+      "back": "Atrás",
+      "search": "Buscar",
+      "download": "Descargar",
+      "downloads": "Descargas",
+      "keyboard": "Teclado",
+      "confirm": "Confirmar",
+      "page": "Página",
+      "menu": "Menú",
+      "close": "Cerrar",
+      "steamKeyboard": "¿No aparece el teclado? Pulsa STEAM + X"
+    },
+    "home": {
+      "seeAll": "Ver todo"
+    },
+    "search": {
+      "header": "Buscar",
+      "submit": "Buscar",
+      "cancel": "Cancelar"
+    },
+    "chart": {
+      "queued": "En cola",
+      "explicit": "Contenido explícito"
+    },
+    "account": {
+      "clearAll": "Borrar todo"
     }
   }
 }

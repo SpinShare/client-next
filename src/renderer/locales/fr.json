@@ -8,6 +8,22 @@
       },
       "placeholder": "Rechercher une chart, un charter, une playlist..."
     },
+    "roomSync": {
+      "header": "Synchronisation du salon",
+      "connected": "Connecté à {host}",
+      "outdated": "Connecté, mais ce client est obsolète. Veuillez mettre à jour votre client SpinShare",
+      "disconnected": "Non connecté. Veuillez vérifier que \"websocket du salon\" est activé dans les paramètres du jeu et que l'hôte/le port sont corrects",
+      "notInRoom": "Pas dans un salon",
+      "players": "{count} / {max} joueurs",
+      "customsAllowed": "Charts custom autorisées",
+      "customsNotAllowed": "Charts custom non autorisées",
+      "settingsHint": "Vous pouvez configurer le téléchargement/la mise à jour automatique des charts dans les paramètres",
+      "track": {
+        "missing": "Manquante",
+        "notCustom": "Pas une chart custom",
+        "notOnSpinShare": "Pas sur SpinShare"
+      }
+    },
     "auth": {
       "login": "Se connecter",
       "logout": "Se déconnecter",
@@ -277,6 +293,50 @@
         "days3": "3 jours",
         "days7": "7 jours"
       }
+    },
+    "roomSync": {
+      "header": "Synchronisation du salon",
+      "enabled": {
+        "label": "Activer la synchronisation du salon",
+        "description": "Active la prise en charge des salons en ligne de Spin Rhythm XD et télécharge ou met à jour automatiquement les charts nécessaires au salon"
+      },
+      "host": {
+        "label": "Hôte du websocket du salon",
+        "description": "Hôte et port du serveur websocket du salon",
+        "placeholder": "localhost:6767",
+        "invalid": "Utilisez le format hôte:port."
+      },
+      "autoDownload": {
+        "label": "Télécharger automatiquement les charts",
+        "description": "Télécharge les charts du salon qui manquent dans votre bibliothèque"
+      },
+      "autoUpdate": {
+        "label": "Mettre à jour automatiquement les charts",
+        "description": "Met à jour les charts du salon qui sont obsolètes dans votre bibliothèque"
+      }
+    },
+    "experimental": {
+      "header": "Expérimental",
+      "openDebugger": {
+        "label": "Ouvrir le débogueur",
+        "description": "Ouvre les outils de développement",
+        "open": "Ouvrir le débogueur"
+      }
+    },
+    "gamepad": {
+      "mode": {
+        "label": "Mode manette (Big Picture)",
+        "description": "Une interface de type console entièrement contrôlable à la manette. \"Automatique\" l'active sur SteamOS et le Steam Deck.",
+        "auto": "Automatique",
+        "on": "Activé",
+        "off": "Désactivé"
+      },
+      "diagnostics": {
+        "label": "Diagnostic des manettes",
+        "description": "Affiche les manettes détectées par SpinShare. Utile si votre manette ne fonctionne pas.",
+        "show": "Afficher",
+        "hide": "Masquer"
+      }
     }
   },
   "setup": {
@@ -336,6 +396,36 @@
     "queueFinished": {
       "title": "File terminée",
       "body": "Toutes les charts ont été téléchargées ou ont échoué."
+    }
+  },
+  "bigPicture": {
+    "hints": {
+      "select": "Sélectionner",
+      "back": "Retour",
+      "search": "Rechercher",
+      "download": "Télécharger",
+      "downloads": "Téléchargements",
+      "keyboard": "Clavier",
+      "confirm": "Confirmer",
+      "page": "Page",
+      "menu": "Menu",
+      "close": "Fermer",
+      "steamKeyboard": "Le clavier ne s'affiche pas ? Appuyez sur STEAM + X"
+    },
+    "home": {
+      "seeAll": "Tout voir"
+    },
+    "search": {
+      "header": "Recherche",
+      "submit": "Rechercher",
+      "cancel": "Annuler"
+    },
+    "chart": {
+      "queued": "En file d'attente",
+      "explicit": "Contenu explicite"
+    },
+    "account": {
+      "clearAll": "Tout effacer"
     }
   }
 }

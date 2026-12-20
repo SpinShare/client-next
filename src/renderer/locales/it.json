@@ -8,6 +8,22 @@
       },
       "placeholder": "Cerca chart, creatori o una playlist..."
     },
+    "roomSync": {
+      "header": "Sincronizzazione lobby",
+      "connected": "Connesso a {host}",
+      "outdated": "Connesso, ma questo client non è aggiornato. Aggiorna il tuo client SpinShare",
+      "disconnected": "Non connesso. Controlla che \"lobby Websocket\" sia abilitato nelle impostazioni del gioco e che host/porta siano corretti",
+      "notInRoom": "Non in una lobby",
+      "players": "{count} / {max} giocatori",
+      "customsAllowed": "Chart custom consentiti",
+      "customsNotAllowed": "Chart custom non consentiti",
+      "settingsHint": "Puoi configurare il download/aggiornamento automatico dei chart nelle impostazioni",
+      "track": {
+        "missing": "Mancante",
+        "notCustom": "Non è un chart custom",
+        "notOnSpinShare": "Non presente su SpinShare"
+      }
+    },
     "auth": {
       "login": "Accedi",
       "logout": "Logout",
@@ -277,6 +293,50 @@
         "days3": "3 giorni",
         "days7": "7 giorni"
       }
+    },
+    "roomSync": {
+      "header": "Sincronizzazione lobby",
+      "enabled": {
+        "label": "Abilita sincronizzazione lobby",
+        "description": "Abilita il supporto alle lobby online di Spin Rhythm XD e scarica o aggiorna automaticamente i chart necessari per la lobby"
+      },
+      "host": {
+        "label": "Host del lobby Websocket",
+        "description": "Host e porta del server websocket della lobby",
+        "placeholder": "localhost:6767",
+        "invalid": "Usa il formato host:porta."
+      },
+      "autoDownload": {
+        "label": "Scarica chart automaticamente",
+        "description": "Scarica i chart della lobby che mancano nella tua libreria"
+      },
+      "autoUpdate": {
+        "label": "Aggiorna chart automaticamente",
+        "description": "Aggiorna i chart della lobby che non sono aggiornati nella tua libreria"
+      }
+    },
+    "experimental": {
+      "header": "Sperimentale",
+      "openDebugger": {
+        "label": "Apri debugger",
+        "description": "Apre gli strumenti per sviluppatori",
+        "open": "Apri debugger"
+      }
+    },
+    "gamepad": {
+      "mode": {
+        "label": "Modalità gamepad (Big Picture)",
+        "description": "Un'interfaccia in stile console che puoi controllare completamente con un gamepad. \"Automatica\" la attiva su SteamOS e Steam Deck.",
+        "auto": "Automatica",
+        "on": "Attivata",
+        "off": "Disattivata"
+      },
+      "diagnostics": {
+        "label": "Diagnostica controller",
+        "description": "Mostra quali controller rileva SpinShare. Utile se il tuo controller non funziona.",
+        "show": "Mostra",
+        "hide": "Nascondi"
+      }
     }
   },
   "setup": {
@@ -336,6 +396,36 @@
     "queueFinished": {
       "title": "Coda completata",
       "body": "Tutti i chart sono stati scaricati o non sono riusciti."
+    }
+  },
+  "bigPicture": {
+    "hints": {
+      "select": "Seleziona",
+      "back": "Indietro",
+      "search": "Cerca",
+      "download": "Scarica",
+      "downloads": "Download",
+      "keyboard": "Tastiera",
+      "confirm": "Conferma",
+      "page": "Pagina",
+      "menu": "Menu",
+      "close": "Chiudi",
+      "steamKeyboard": "La tastiera non appare? Premi STEAM + X"
+    },
+    "home": {
+      "seeAll": "Vedi tutto"
+    },
+    "search": {
+      "header": "Cerca",
+      "submit": "Cerca",
+      "cancel": "Annulla"
+    },
+    "chart": {
+      "queued": "In coda",
+      "explicit": "Contenuto esplicito"
+    },
+    "account": {
+      "clearAll": "Cancella tutto"
     }
   }
 }

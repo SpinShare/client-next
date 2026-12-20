@@ -8,6 +8,22 @@
       },
       "placeholder": "Een chart, charter of afspeellijst zoeken..."
     },
+    "roomSync": {
+      "header": "Room-synchronisatie",
+      "connected": "Verbonden met {host}",
+      "outdated": "Verbonden, maar deze client is verouderd. Werk uw SpinShare-client bij",
+      "disconnected": "Niet verbonden. Controleer of \"Room Websocket\" is ingeschakeld in de spelinstellingen en of host/poort correct zijn",
+      "notInRoom": "Niet in een room",
+      "players": "{count} / {max} spelers",
+      "customsAllowed": "Customs toegestaan",
+      "customsNotAllowed": "Customs niet toegestaan",
+      "settingsHint": "U kunt het automatisch downloaden/bijwerken van charts instellen in de instellingen",
+      "track": {
+        "missing": "Ontbreekt",
+        "notCustom": "Geen custom chart",
+        "notOnSpinShare": "Niet op SpinShare"
+      }
+    },
     "auth": {
       "login": "Aanmelden",
       "logout": "Afmelden",
@@ -277,6 +293,50 @@
         "days3": "3 dagen",
         "days7": "7 dagen"
       }
+    },
+    "roomSync": {
+      "header": "Room-synchronisatie",
+      "enabled": {
+        "label": "Room-synchronisatie inschakelen",
+        "description": "Schakelt ondersteuning voor online rooms van Spin Rhythm XD in en downloadt of werkt de charts die nodig zijn voor de room automatisch bij"
+      },
+      "host": {
+        "label": "Room Websocket-host",
+        "description": "Host en poort van de room websocket-server",
+        "placeholder": "localhost:6767",
+        "invalid": "Gebruik het formaat host:poort."
+      },
+      "autoDownload": {
+        "label": "Charts automatisch downloaden",
+        "description": "Downloadt charts van de room die ontbreken in uw bibliotheek"
+      },
+      "autoUpdate": {
+        "label": "Charts automatisch bijwerken",
+        "description": "Werkt charts van de room bij die verouderd zijn in uw bibliotheek"
+      }
+    },
+    "experimental": {
+      "header": "Experimenteel",
+      "openDebugger": {
+        "label": "Debugger openen",
+        "description": "Opent de ontwikkelaarstools",
+        "open": "Debugger openen"
+      }
+    },
+    "gamepad": {
+      "mode": {
+        "label": "Gamepadmodus (Big Picture)",
+        "description": "Een console-achtige interface die u volledig met een gamepad kunt bedienen. \"Automatisch\" schakelt deze in op SteamOS en de Steam Deck.",
+        "auto": "Automatisch",
+        "on": "Aan",
+        "off": "Uit"
+      },
+      "diagnostics": {
+        "label": "Controllerdiagnose",
+        "description": "Toont welke controllers SpinShare detecteert. Handig als uw controller niet werkt.",
+        "show": "Tonen",
+        "hide": "Verbergen"
+      }
     }
   },
   "setup": {
@@ -336,6 +396,36 @@
     "queueFinished": {
       "title": "Wachtrij voltooid",
       "body": "Alle charts zijn gedownload of mislukt."
+    }
+  },
+  "bigPicture": {
+    "hints": {
+      "select": "Selecteren",
+      "back": "Terug",
+      "search": "Zoeken",
+      "download": "Downloaden",
+      "downloads": "Downloads",
+      "keyboard": "Toetsenbord",
+      "confirm": "Bevestigen",
+      "page": "Pagina",
+      "menu": "Menu",
+      "close": "Sluiten",
+      "steamKeyboard": "Toetsenbord verschijnt niet? Druk op STEAM + X"
+    },
+    "home": {
+      "seeAll": "Alles bekijken"
+    },
+    "search": {
+      "header": "Zoeken",
+      "submit": "Zoeken",
+      "cancel": "Annuleren"
+    },
+    "chart": {
+      "queued": "In wachtrij",
+      "explicit": "Expliciete inhoud"
+    },
+    "account": {
+      "clearAll": "Alles wissen"
     }
   }
 }

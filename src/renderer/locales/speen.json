@@ -8,6 +8,22 @@
       },
       "placeholder": "Speen speen speen, speen, speen speen..."
     },
+    "roomSync": {
+      "header": "Speen Speen",
+      "connected": "Speen speen {host}",
+      "outdated": "Speen, speen speen speen speen speen. Speen speen speen SpinShare speen",
+      "disconnected": "Speen speen, speen speen speen \"Speen Speen\" speen speen speen speen speen speen speen/speen speen speen",
+      "notInRoom": "Speen speen speen",
+      "players": "{count} / {max} speen",
+      "customsAllowed": "Speen speen",
+      "customsNotAllowed": "Speen speen speen",
+      "settingsHint": "Speen speen speen speen speen/speen speen speen speen speen speen",
+      "track": {
+        "missing": "Speen",
+        "notCustom": "Speen speen speen speen",
+        "notOnSpinShare": "Speen speen SpinShare"
+      }
+    },
     "auth": {
       "login": "Speen",
       "logout": "Speen",
@@ -277,6 +293,50 @@
         "days3": "3 speen",
         "days7": "7 speen"
       }
+    },
+    "roomSync": {
+      "header": "Speen Speen",
+      "enabled": {
+        "label": "Speen Speen Speen",
+        "description": "Speen Speen Speen XD Speen Speen speen speen speen speen speen speen speen speen speen speen speen speen"
+      },
+      "host": {
+        "label": "Speen Speen speen",
+        "description": "Speen speen speen speen speen speen speen",
+        "placeholder": "localhost:6767",
+        "invalid": "Speen speen speen speen:speen."
+      },
+      "autoDownload": {
+        "label": "Speen speen speen",
+        "description": "Speen speen speen speen speen speen speen speen speen"
+      },
+      "autoUpdate": {
+        "label": "Speen speen speen",
+        "description": "Speen speen speen speen speen speen speen speen speen"
+      }
+    },
+    "experimental": {
+      "header": "Speen",
+      "openDebugger": {
+        "label": "Speen Speen",
+        "description": "Speen speen speen speen",
+        "open": "Speen Speen"
+      }
+    },
+    "gamepad": {
+      "mode": {
+        "label": "Speen speen (Speen Speen)",
+        "description": "Speen speen-speen speen speen speen speen speen speen speen speen. \"Speen\" speen speen speen SpeenOS speen speen Speen Speen.",
+        "auto": "Speen",
+        "on": "Speen",
+        "off": "Speen"
+      },
+      "diagnostics": {
+        "label": "Speen speen",
+        "description": "Speen speen speen SpinShare speen. Speen speen speen speen speen speen.",
+        "show": "Speen",
+        "hide": "Speen"
+      }
     }
   },
   "setup": {
@@ -336,6 +396,36 @@
     "queueFinished": {
       "title": "Speen speen",
       "body": "Speen speen speen speen speen speen."
+    }
+  },
+  "bigPicture": {
+    "hints": {
+      "select": "Speen",
+      "back": "Speen",
+      "search": "Speen",
+      "download": "Speen",
+      "downloads": "Speen",
+      "keyboard": "Speen",
+      "confirm": "Speen",
+      "page": "Speen",
+      "menu": "Speen",
+      "close": "Speen",
+      "steamKeyboard": "Speen speen speen? Speen STEAM + X"
+    },
+    "home": {
+      "seeAll": "Speen speen"
+    },
+    "search": {
+      "header": "Speen",
+      "submit": "Speen",
+      "cancel": "Speen"
+    },
+    "chart": {
+      "queued": "Speen",
+      "explicit": "Speen speen"
+    },
+    "account": {
+      "clearAll": "Speen speen"
     }
   }
 }

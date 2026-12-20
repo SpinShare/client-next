@@ -2,340 +2,430 @@
   "header": {
     "search": {
       "type": {
-        "charts": "",
-        "playlists": "",
-        "users": ""
+        "charts": "채보",
+        "playlists": "플레이리스트",
+        "users": "사용자"
       },
-      "placeholder": ""
+      "placeholder": "채보, 채보 제작자 또는 플레이리스트 검색..."
+    },
+    "roomSync": {
+      "header": "방 동기화",
+      "connected": "{host}에 연결됨",
+      "outdated": "연결되었지만 클라이언트가 오래된 버전입니다. SpinShare 클라이언트를 업데이트해 주세요",
+      "disconnected": "연결되지 않았습니다. 게임 설정에서 \"Room Websocket\"이 활성화되어 있는지, 호스트/포트가 올바른지 확인해 주세요",
+      "notInRoom": "방에 참여하지 않음",
+      "players": "{count} / {max}명",
+      "customsAllowed": "커스텀 허용",
+      "customsNotAllowed": "커스텀 허용 안 함",
+      "settingsHint": "설정에서 채보 자동 다운로드/업데이트를 설정할 수 있습니다",
+      "track": {
+        "missing": "없음",
+        "notCustom": "커스텀 채보 아님",
+        "notOnSpinShare": "SpinShare에 없음"
+      }
     },
     "auth": {
-      "login": "",
-      "logout": "",
-      "upload": "",
-      "profile": "",
-      "charts": "",
-      "reviews": "",
-      "playlists": "",
-      "spinPlays": "",
+      "login": "로그인",
+      "logout": "로그아웃",
+      "upload": "업로드",
+      "profile": "프로필",
+      "charts": "채보",
+      "reviews": "리뷰",
+      "playlists": "플레이리스트",
+      "spinPlays": "SpinPlays",
       "notifications": {
-        "header": "",
-        "noNotifications": "",
-        "newReview": "",
-        "newSpinPlay": "",
-        "receivedCard": ""
+        "header": "알림",
+        "noNotifications": "알림이 없습니다",
+        "newReview": "{username}님이 내 채보 '{title}'에 리뷰를 남겼습니다",
+        "newSpinPlay": "{username}님이 내 채보 '{title}'에 SpinPlay를 추가했습니다",
+        "receivedCard": "프로필 카드 '{card}'을(를) 받았습니다"
       }
     }
   },
   "sidebar": {
-    "frontpage": "",
-    "newest": "",
-    "updated": "",
-    "hotThisWeek": "",
-    "hotThisMonth": "",
-    "library": "",
-    "toggleSidebar": "",
+    "frontpage": "메인",
+    "newest": "최신",
+    "updated": "업데이트됨",
+    "hotThisWeek": "이번 주 인기",
+    "hotThisMonth": "이번 달 인기",
+    "library": "라이브러리",
+    "toggleSidebar": "사이드바 전환",
     "downloadQueue": {
-      "downloads": "",
-      "header": "",
-      "noDownloads": ""
+      "downloads": "다운로드",
+      "header": "다운로드 대기열 ({count})",
+      "noDownloads": "대기 중인 다운로드가 없습니다."
     },
-    "settings": ""
+    "settings": "설정"
   },
   "connect": {
     "login": {
-      "header": "",
-      "body": ""
+      "header": "계정에 로그인",
+      "body": "{link}에 접속하여 계정에 로그인하세요."
     },
     "code": {
-      "header": "",
-      "body": "",
-      "link_label": ""
+      "header": "연결 코드 확인",
+      "body": "{link}를 클릭하거나 오른쪽 상단의 프로필 사진을 클릭한 후 <strong>Settings</strong>로 이동하세요. <strong>Connect</strong> 탭에서 연결 코드를 확인할 수 있습니다.",
+      "link_label": "여기"
     },
     "input": {
-      "header": "",
-      "body": "",
-      "placeholder": "",
-      "login": "",
-      "errorIncorrect": "",
-      "errorServer": ""
+      "header": "연결 코드 입력",
+      "body": "아래에 연결 코드를 입력하고 <strong>계정에 로그인</strong>을 클릭하세요.",
+      "placeholder": "연결 코드...",
+      "login": "계정에 로그인",
+      "errorIncorrect": "연결 코드가 올바르지 않습니다. 다시 시도해 주세요.",
+      "errorServer": "로그인할 수 없습니다. 나중에 다시 시도해 주세요."
     }
   },
   "discover": {
     "promos": {
-      "header": ""
+      "header": "둘러보기"
     },
     "featured": {
-      "header": "",
-      "seeMore": ""
+      "header": "추천",
+      "seeMore": "더 보기"
     },
-    "previousPage": "",
-    "nextPage": ""
+    "previousPage": "이전 페이지",
+    "nextPage": "다음 페이지"
   },
   "user": {
-    "supporter": "",
-    "verified": "",
+    "supporter": "서포터",
+    "verified": "인증됨",
     "tabs": {
-      "detail": "",
-      "charts": "",
-      "reviews": "",
-      "playlists": "",
-      "spinPlays": ""
+      "detail": "상세 정보",
+      "charts": "채보 ({count})",
+      "reviews": "리뷰 ({count})",
+      "playlists": "플레이리스트 ({count})",
+      "spinPlays": "SpinPlays ({count})"
     },
-    "noCards": "",
-    "noCharts": "",
-    "noReviews": "",
-    "noSpinPlays": ""
+    "noCards": "아직 받은 카드가 없습니다.",
+    "noCharts": "아직 업로드한 채보가 없습니다.",
+    "noReviews": "아직 작성한 리뷰가 없습니다.",
+    "noSpinPlays": "아직 업로드한 SpinPlay가 없습니다."
   },
   "chart": {
-    "explicitLabel": "",
-    "noDescription": "",
-    "noPlaylists": "",
-    "noReviews": "",
-    "noSpinPlays": "",
+    "explicitLabel": "민감한 콘텐츠 – 마우스를 올리면 표시됩니다",
+    "noDescription": "아직 설명이 없습니다.",
+    "noPlaylists": "아직 포함된 플레이리스트가 없습니다.",
+    "noReviews": "아직 리뷰가 없습니다.",
+    "noSpinPlays": "아직 SpinPlay가 없습니다.",
     "status": {
-      "local": "",
-      "installed": "",
-      "outOfDate": ""
+      "local": "로컬",
+      "installed": "설치됨",
+      "outOfDate": "구버전"
     },
-    "play": "",
-    "addToQueue": "",
-    "update": "",
-    "redownload": "",
+    "play": "플레이",
+    "addToQueue": "대기열에 추가",
+    "update": "업데이트",
+    "redownload": "다시 다운로드",
     "tabs": {
-      "detail": "",
-      "reviews": "",
-      "playlists": "",
-      "spinPlays": ""
+      "detail": "상세 정보",
+      "reviews": "리뷰",
+      "playlists": "플레이리스트",
+      "spinPlays": "SpinPlays"
     },
     "playDialog": {
-      "header": "",
-      "body": "",
-      "close": ""
+      "header": "플레이",
+      "body": "난이도를 선택하면 Spin Rhythm XD가 실행되고 <strong>{title}</strong>을(를) 바로 플레이합니다.",
+      "close": "닫기"
     },
     "statistics": {
-      "views": "",
-      "downloads": "",
-      "uploaded": "",
-      "updated": ""
+      "views": "조회수",
+      "downloads": "다운로드",
+      "uploaded": "업로드일",
+      "updated": "업데이트일"
     },
     "dlc": {
-      "header": "",
-      "body": ""
+      "header": "DLC 필요",
+      "body": "앞으로 이 채보를 플레이하려면 DLC <strong>{title}</strong>이(가) 필요합니다."
     }
   },
   "playlist": {
-    "official": "",
-    "count": "",
-    "addToQueue": "",
-    "withChartsBy": ""
+    "official": "공식",
+    "count": "채보 {count}개",
+    "addToQueue": "대기열에 추가",
+    "withChartsBy": "참여 채보 제작자"
   },
   "review": {
-    "noComment": "",
-    "recommended": "",
+    "noComment": "코멘트 없음.",
+    "recommended": "추천",
     "yourReview": {
-      "header": "",
-      "noReview": "",
+      "header": "내 리뷰",
+      "noReview": "아직 이 채보에 리뷰를 작성하지 않았습니다.",
       "actions": {
-        "write": "",
-        "edit": "",
-        "remove": ""
+        "write": "리뷰 작성",
+        "edit": "리뷰 수정",
+        "remove": "리뷰 삭제"
       }
     },
     "overlay": {
-      "header": "",
-      "commentPlaceholder": "",
-      "recommendedLabel": "",
-      "save": "",
-      "close": ""
+      "header": "리뷰 작성/수정",
+      "commentPlaceholder": "코멘트를 입력하세요...",
+      "recommendedLabel": "다른 사람에게 이 채보를 추천하시나요?",
+      "save": "저장",
+      "close": "닫기"
     }
   },
   "search": {
-    "minimumDifficulty": "",
-    "maximumDifficulty": "",
-    "explicit": "",
-    "apply": "",
-    "noChartResults": "",
-    "noPlaylistResults": "",
-    "noUserResults": ""
+    "minimumDifficulty": "최소 난이도",
+    "maximumDifficulty": "최대 난이도",
+    "explicit": "민감한 콘텐츠",
+    "apply": "적용",
+    "noChartResults": "채보를 찾을 수 없습니다. 다른 검색어를 입력하거나 위의 필터를 조정해 보세요.",
+    "noPlaylistResults": "플레이리스트를 찾을 수 없습니다. 다른 검색어를 입력해 보세요.",
+    "noUserResults": "사용자를 찾을 수 없습니다. 다른 검색어를 입력해 보세요."
   },
   "difficulty": {
-    "easy": "",
-    "normal": "",
-    "hard": "",
-    "expert": "",
-    "xd": "",
-    "remixd": ""
+    "easy": "Easy",
+    "normal": "Normal",
+    "hard": "Hard",
+    "expert": "Expert",
+    "xd": "XD",
+    "remixd": "RemiXD"
   },
   "library": {
-    "header": "",
-    "open": "",
-    "rebuild": "",
-    "noCharts": ""
+    "header": "라이브러리",
+    "open": "열기",
+    "rebuild": "재구성",
+    "noCharts": "채보를 찾을 수 없습니다. 캐시를 재구성하거나 채보를 다운로드하세요."
   },
   "updateToast": {
-    "header": "",
-    "body": "",
+    "header": "업데이트 가능",
+    "body": "최신 버전으로 업데이트하여 새로운 기능과 버그 수정 사항을 받아 보세요.",
     "actions": {
-      "get": "",
-      "later": ""
+      "get": "업데이트 받기",
+      "later": "나중에"
     }
   },
   "settings": {
     "general": {
-      "header": "",
-      "version": "",
-      "checkForUpdates": "",
-      "getUpdate": "",
+      "header": "일반",
+      "version": "버전 {version}",
+      "checkForUpdates": "업데이트 확인",
+      "getUpdate": "업데이트 받기",
       "theme": {
-        "label": "",
-        "dark": "",
-        "light": ""
+        "label": "테마",
+        "dark": "다크 모드",
+        "light": "라이트 모드"
       },
       "language": {
-        "label": "",
-        "description": ""
+        "label": "언어",
+        "description": "번역: Crowdin"
       }
     },
     "interface": {
-      "header": "",
+      "header": "인터페이스",
       "showExplicit": {
-        "label": "",
-        "description": ""
+        "label": "민감한 콘텐츠 표시",
+        "description": "민감한 채보의 메타데이터 흐림 효과를 자동으로 해제합니다"
       },
       "downloadNotifications": {
-        "label": "",
-        "description": ""
+        "label": "다운로드 알림",
+        "description": "채보 다운로드가 완료되거나 대기열이 끝나면 알립니다"
       },
       "openDownloadQueue": {
-        "label": "",
-        "description": ""
+        "label": "다운로드 대기열 열기",
+        "description": "새 채보가 대기열에 추가될 때마다 다운로드 대기열을 자동으로 엽니다"
       },
       "hideQueueDoneCheckmark": {
-        "label": "",
-        "description": ""
+        "label": "다운로드 대기열 체크 표시 숨기기",
+        "description": "모든 다운로드가 완료되면 다운로드 대기열의 체크 표시를 숨깁니다"
       },
       "sfxEnabled": {
-        "label": "",
-        "description": ""
+        "label": "효과음 사용",
+        "description": "UI 효과음을 재생합니다"
       },
       "musicEnabled": {
-        "label": "",
-        "description": "",
-        "credit": ""
+        "label": "메뉴 음악 사용",
+        "description": "메뉴 음악을 재생합니다",
+        "credit": "음악: {artist}"
       },
       "musicTrack": {
-        "label": "",
-        "description": "",
+        "label": "메뉴 음악",
+        "description": "메뉴 음악으로 재생할 트랙",
         "current": "3.0",
-        "classic": "",
-        "custom": ""
+        "classic": "클래식 (3.0 이전)",
+        "custom": "사용자 지정"
       },
       "musicCustomPath": {
-        "label": "",
-        "description": "",
-        "placeholder": "",
-        "select": "",
-        "noFile": ""
+        "label": "사용자 지정 메뉴 음악",
+        "description": "메뉴 음악으로 재생할 오디오 파일 (ogg, mp3, wav, flac, m4a, opus)",
+        "placeholder": "선택된 파일 없음",
+        "select": "선택",
+        "noFile": "사용자 지정 메뉴 음악을 재생하려면 오디오 파일을 선택하세요"
       },
       "musicVolume": {
-        "label": "",
-        "description": ""
+        "label": "메뉴 음악 음량",
+        "description": "메뉴 음악의 음량"
       },
       "sfxVolume": {
-        "label": "",
-        "description": ""
+        "label": "효과음 음량",
+        "description": "UI 효과음의 음량"
       },
       "previewVolume": {
-        "label": "",
-        "description": ""
+        "label": "미리 듣기 음량",
+        "description": "채보 미리 듣기의 음량"
       }
     },
     "account": {
-      "header": "",
+      "header": "계정",
       "logout": {
-        "label": "",
-        "description": "",
-        "logout": ""
+        "label": "로그아웃",
+        "description": "로그아웃한 후에는 spinsha.re에서 'SpinShare Next'의 접근 권한도 제거하는 것이 좋습니다",
+        "logout": "로그아웃"
       }
     },
     "game": {
-      "header": "",
+      "header": "게임",
       "pathCustoms": {
-        "label": "",
-        "description": "",
-        "placeholder": "",
-        "notAFolder": "",
-        "select": "",
-        "detect": ""
+        "label": "커스텀 경로",
+        "description": "커스텀 채보 폴더 경로",
+        "placeholder": "아직 설정되지 않음",
+        "notAFolder": "이 경로는 올바른 폴더가 아닙니다.",
+        "select": "선택",
+        "detect": "자동 감지"
       },
       "libraryHashCache": {
-        "label": "",
-        "description": "",
-        "hours4": "",
-        "hours12": "",
-        "day1": "",
-        "days3": "",
-        "days7": ""
+        "label": "업데이트 확인 주기",
+        "description": "SpinShare에 업데이트가 있는 채보를 라이브러리가 기억하는 기간",
+        "hours4": "4시간",
+        "hours12": "12시간",
+        "day1": "1일",
+        "days3": "3일",
+        "days7": "7일"
+      }
+    },
+    "roomSync": {
+      "header": "방 동기화",
+      "enabled": {
+        "label": "방 동기화 사용",
+        "description": "Spin Rhythm XD 온라인 방을 지원하며, 방에 필요한 채보를 자동으로 다운로드하거나 업데이트합니다"
+      },
+      "host": {
+        "label": "방 웹소켓 호스트",
+        "description": "방 웹소켓 서버의 호스트와 포트",
+        "placeholder": "localhost:6767",
+        "invalid": "host:port 형식으로 입력하세요."
+      },
+      "autoDownload": {
+        "label": "채보 자동 다운로드",
+        "description": "라이브러리에 없는 방의 채보를 다운로드합니다"
+      },
+      "autoUpdate": {
+        "label": "채보 자동 업데이트",
+        "description": "라이브러리에 있는 방의 채보가 구버전이면 업데이트합니다"
+      }
+    },
+    "experimental": {
+      "header": "실험적 기능",
+      "openDebugger": {
+        "label": "디버거 열기",
+        "description": "개발자 도구를 엽니다",
+        "open": "디버거 열기"
+      }
+    },
+    "gamepad": {
+      "mode": {
+        "label": "게임패드 모드 (Big Picture)",
+        "description": "게임패드로 모든 조작이 가능한 콘솔 스타일 인터페이스입니다. \"자동\"으로 설정하면 SteamOS와 Steam Deck에서 켜집니다.",
+        "auto": "자동",
+        "on": "켜기",
+        "off": "끄기"
+      },
+      "diagnostics": {
+        "label": "컨트롤러 진단",
+        "description": "SpinShare가 감지한 컨트롤러를 표시합니다. 컨트롤러가 작동하지 않을 때 유용합니다.",
+        "show": "표시",
+        "hide": "숨기기"
       }
     }
   },
   "setup": {
     "introduction": {
-      "body": ""
+      "body": "SpinShare 데스크톱 클라이언트를 다운로드해 주셔서 감사합니다! SpinShare 커뮤니티에서 채보를 다운로드하기 전에 먼저 초기 설정을 진행해야 합니다."
     },
     "general": {
-      "header": ""
+      "header": "일반 설정"
     },
     "game": {
-      "header": "",
-      "tip": ""
+      "header": "게임 설정",
+      "tip": "팁: 커스텀 채보를 다른 폴더나 다른 드라이브에 저장하려면 Steam 실행 옵션에 {code}을(를) 추가하면 됩니다."
     },
     "cache": {
-      "header": "",
-      "body": "",
-      "explanation": "",
-      "timeNeeded": "",
-      "tip": "",
-      "analyze": "",
-      "done": ""
+      "header": "라이브러리 캐시",
+      "body": "채보가 이미 설치되어 있는지, 업데이트가 있는지 쉽게 표시하려면 캐시를 생성해야 합니다.",
+      "explanation": "이 캐시는 게임의 커스텀 채보 폴더를 살펴보고 기존 채보 목록이 담긴 작은 텍스트 파일을 만듭니다. 또한 앨범 아트의 작은 썸네일을 만들어 두어 채보가 많이 설치되어 있어도 더 안정적으로 둘러볼 수 있습니다.",
+      "timeNeeded": "아직 Spin Rhythm XD 커스텀 채보를 설치하지 않았다면 이 단계는 바로 끝납니다. 라이브러리가 매우 크다면 최대 1분 정도 걸릴 수 있습니다.",
+      "tip": "팁: 라이브러리 탭에서 언제든지 라이브러리를 다시 분석할 수 있습니다.",
+      "analyze": "라이브러리 분석",
+      "done": "준비 완료!"
     },
     "done": {
-      "header": "",
-      "body": "",
-      "tip": "",
-      "welcome": ""
+      "header": "설정 완료!",
+      "body": "이제 SpinShare 데스크톱 클라이언트 설정이 끝났습니다. 클릭 한 번이면 Spin Rhythm XD용 커스텀 채보 수천 개를 만나 볼 수 있습니다.",
+      "tip": "팁: 오른쪽 상단을 클릭하여 계정에 로그인하세요. 로그인하면 웹사이트에 가지 않고도 채보에 리뷰를 남기거나 플레이리스트에 편리하게 추가할 수 있습니다. 앞으로는 직접 만든 커스텀 채보도 업로드할 수 있게 됩니다.",
+      "welcome": "그럼 이제 <strong>리듬 차원</strong>으로 들어가 볼까요!"
     }
   },
   "dialogs": {
     "chartNotFound": {
-      "title": "",
-      "message": ""
+      "title": "채보 불러오기 오류",
+      "message": "다음 ID의 채보가 없습니다: {id}"
     },
     "userNotFound": {
-      "title": "",
-      "message": ""
+      "title": "사용자 불러오기 오류",
+      "message": "다음 ID의 사용자가 없습니다: {id}"
     },
     "playlistNotFound": {
-      "title": "",
-      "message": ""
+      "title": "플레이리스트 불러오기 오류",
+      "message": "다음 ID의 플레이리스트가 없습니다: {id}"
     },
     "selectFolder": {
-      "title": "",
-      "message": "",
-      "button": ""
+      "title": "폴더 선택",
+      "message": "열 폴더를 선택하세요",
+      "button": "열기"
     },
     "selectMusicFile": {
-      "title": "",
-      "button": "",
-      "filter": ""
+      "title": "메뉴 음악 선택",
+      "button": "선택",
+      "filter": "오디오 파일"
     }
   },
   "notifications": {
-    "downloadComplete": "",
-    "downloadFailed": "",
+    "downloadComplete": "다운로드 완료",
+    "downloadFailed": "다운로드 실패",
     "queueFinished": {
-      "title": "",
-      "body": ""
+      "title": "대기열 완료",
+      "body": "모든 채보의 다운로드가 완료되었거나 실패했습니다."
+    }
+  },
+  "bigPicture": {
+    "hints": {
+      "select": "선택",
+      "back": "뒤로",
+      "search": "검색",
+      "download": "다운로드",
+      "downloads": "다운로드 목록",
+      "keyboard": "키보드",
+      "confirm": "확인",
+      "page": "페이지",
+      "menu": "메뉴",
+      "close": "닫기",
+      "steamKeyboard": "키보드가 나타나지 않나요? STEAM + X를 누르세요"
+    },
+    "home": {
+      "seeAll": "모두 보기"
+    },
+    "search": {
+      "header": "검색",
+      "submit": "검색",
+      "cancel": "취소"
+    },
+    "chart": {
+      "queued": "대기 중",
+      "explicit": "민감한 콘텐츠"
+    },
+    "account": {
+      "clearAll": "모두 지우기"
     }
   }
 }

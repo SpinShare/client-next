@@ -8,6 +8,22 @@
       },
       "placeholder": "搜索谱面、谱师或歌单..."
     },
+    "roomSync": {
+      "header": "房间同步",
+      "connected": "已连接到 {host}",
+      "outdated": "已连接，但此客户端版本过旧。请更新你的 SpinShare 客户端",
+      "disconnected": "未连接。请检查游戏设置中的“启用房间 Websocket”是否已开启，以及主机/端口是否正确",
+      "notInRoom": "不在房间中",
+      "players": "{count} / {max} 名玩家",
+      "customsAllowed": "允许自制谱面",
+      "customsNotAllowed": "不允许自制谱面",
+      "settingsHint": "你可以在设置中开启谱面的自动下载/更新",
+      "track": {
+        "missing": "缺失",
+        "notCustom": "非自制谱面",
+        "notOnSpinShare": "不在 SpinShare 上"
+      }
+    },
     "auth": {
       "login": "登录",
       "logout": "退出登录",
@@ -277,6 +293,50 @@
         "days3": "3 天",
         "days7": "7 天"
       }
+    },
+    "roomSync": {
+      "header": "房间同步",
+      "enabled": {
+        "label": "启用房间同步",
+        "description": "启用 Spin Rhythm XD 在线房间支持，并自动下载或更新房间所需的谱面"
+      },
+      "host": {
+        "label": "房间 Websocket 主机",
+        "description": "房间 Websocket 服务器的主机和端口",
+        "placeholder": "localhost:6767",
+        "invalid": "请使用 host:port 格式。"
+      },
+      "autoDownload": {
+        "label": "自动下载谱面",
+        "description": "下载房间中你曲库里缺少的谱面"
+      },
+      "autoUpdate": {
+        "label": "自动更新谱面",
+        "description": "更新房间中你曲库里已过时的谱面"
+      }
+    },
+    "experimental": {
+      "header": "实验性功能",
+      "openDebugger": {
+        "label": "打开调试器",
+        "description": "打开开发者工具",
+        "open": "打开调试器"
+      }
+    },
+    "gamepad": {
+      "mode": {
+        "label": "手柄模式（Big Picture）",
+        "description": "可完全用手柄操作的主机风格界面。“自动”会在 SteamOS 和 Steam Deck 上启用。",
+        "auto": "自动",
+        "on": "开",
+        "off": "关"
+      },
+      "diagnostics": {
+        "label": "手柄诊断",
+        "description": "显示 SpinShare 检测到的手柄。手柄无法使用时很有帮助。",
+        "show": "显示",
+        "hide": "隐藏"
+      }
     }
   },
   "setup": {
@@ -336,6 +396,36 @@
     "queueFinished": {
       "title": "队列已完成",
       "body": "所有谱面均已下载或下载失败。"
+    }
+  },
+  "bigPicture": {
+    "hints": {
+      "select": "选择",
+      "back": "返回",
+      "search": "搜索",
+      "download": "下载",
+      "downloads": "下载列表",
+      "keyboard": "键盘",
+      "confirm": "确认",
+      "page": "翻页",
+      "menu": "菜单",
+      "close": "关闭",
+      "steamKeyboard": "键盘没有弹出？请按 STEAM + X"
+    },
+    "home": {
+      "seeAll": "查看全部"
+    },
+    "search": {
+      "header": "搜索",
+      "submit": "搜索",
+      "cancel": "取消"
+    },
+    "chart": {
+      "queued": "已加入队列",
+      "explicit": "露骨内容"
+    },
+    "account": {
+      "clearAll": "全部清除"
     }
   }
 }
