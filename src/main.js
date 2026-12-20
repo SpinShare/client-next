@@ -63,6 +63,7 @@ const gotTheLock = !isX11RelaunchParent && app.requestSingleInstanceLock({ force
 let mainWindow = null;
 
 if (isX11RelaunchParent) {
+    // Waiting for X11
 } else if (!gotTheLock) {
     app.quit();
 } else {
